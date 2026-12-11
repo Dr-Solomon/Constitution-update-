@@ -1,0 +1,1432 @@
+By Dr. Solomon 
+<!DOCTYPE html>
+<html lang="am" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>የኢ.ፌ.ዲ.ሪ ሕገ መንግሥት ማሻሻያ ረቂቅ ቁጥር 1/2019 — ሙሉ ሰነድ</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Noto Sans Ethiopic & Abyssinica SIL for crisp Amharic rendering -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=Noto+Sans+Ethiopic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              950: '#07090D',
+              900: '#0B0E14',
+              850: '#10141D',
+              800: '#141923',
+              700: '#1D2432',
+            },
+            gold: {
+              100: '#FDF8E7',
+              200: '#F7E7B4',
+              300: '#F3D678',
+              400: '#E8C252',
+              500: '#D4AF37',
+              600: '#B89225',
+              700: '#8F6E14',
+              800: '#634B0B',
+            }
+          },
+          fontFamily: {
+            ethiopic: ['"Noto Sans Ethiopic"', '"Abyssinica SIL"', 'sans-serif'],
+            serifEthiopic: ['"Abyssinica SIL"', '"Noto Sans Ethiopic"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Base obsidian & gold aesthetic */
+    body {
+      background-color: #0B0E14;
+      color: #F3D678;
+      font-family: 'Noto Sans Ethiopic', 'Abyssinica SIL', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Metallic gold gradient text */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #FFF3C4 0%, #F3D678 30%, #D4AF37 70%, #AA8219 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Subtle gold glow border */
+    .gold-border {
+      border: 1px solid rgba(212, 175, 55, 0.28);
+    }
+    .gold-border-strong {
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      box-shadow: 0 0 24px rgba(212, 175, 55, 0.08);
+    }
+
+    /* Custom gold scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #07090D;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(212, 175, 55, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(212, 175, 55, 0.65);
+    }
+
+    /* Search Highlight */
+    mark.gold-mark {
+      background: rgba(212, 175, 55, 0.35);
+      color: #FFF9E2;
+      padding: 0 3px;
+      border-radius: 4px;
+      border-bottom: 1px solid #FFD700;
+    }
+
+    /* Clause typography scaling */
+    .doc-text-scale {
+      font-size: var(--doc-font-size, 1.05rem);
+      line-height: 1.95;
+    }
+
+    @media print {
+      body {
+        background: #0B0E14 !important;
+        color: #F3D678 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .no-print {
+        display: none !important;
+      }
+      main {
+        margin-left: 0 !important;
+        width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold-500/30 selection:text-gold-100">
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-40 bg-obsidian-950/95 backdrop-blur-md border-b border-gold-500/30 no-print">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Left: Mobile Menu Toggle + Emblem & Title -->
+      <div class="flex items-center gap-3">
+        <button id="mobileMenuBtn" aria-label="ማውጫ ክፈት" class="lg:hidden p-2.5 rounded-xl bg-obsidian-800 gold-border text-gold-300 hover:bg-obsidian-700 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+
+        <!-- Custom Gold Ethiopian Star Emblem SVG -->
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-obsidian-800 gold-border-strong flex items-center justify-center shrink-0">
+          <svg class="w-6 h-6 sm:w-7 sm:h-7 text-gold-400" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+            <circle cx="32" cy="32" r="28" stroke-opacity="0.45" />
+            <polygon points="32,10 38,26 55,26 41,36 46,52 32,42 18,52 23,36 9,26 26,26" stroke="#F3D678" stroke-linejoin="round"/>
+            <line x1="32" y1="4" x2="32" y2="11" stroke="#D4AF37"/>
+            <line x1="56" y1="18" x2="50" y2="22" stroke="#D4AF37"/>
+            <line x1="56" y1="46" x2="50" y2="42" stroke="#D4AF37"/>
+            <line x1="8" y1="18" x2="14" y2="22" stroke="#D4AF37"/>
+            <line x1="8" y1="46" x2="14" y2="42" stroke="#D4AF37"/>
+          </svg>
+        </div>
+
+        <div>
+          <h1 class="text-sm sm:text-lg font-bold gold-gradient-text tracking-wide leading-snug">
+            የኢ.ፌ.ዲ.ሪ ሕገ መንግሥት ማሻሻያ ረቂቅ ቁጥር 1/2019
+          </h1>
+          <p class="text-[11px] sm:text-xs text-gold-400/80">
+            የፌዴሬሽን ምክር ቤት መሸኛ ደብዳቤ እና ሙሉ 22 ገጾች ሰነድ (አንቀጽ 1 – 16 እና አባሪ)
+          </p>
+        </div>
+      </div>
+
+      <!-- Center: Live Search Bar -->
+      <div class="relative flex-1 max-w-md w-full order-3 md:order-2">
+        <div class="relative flex items-center">
+          <svg class="w-4 h-4 text-gold-400 absolute right-3.5 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z"/>
+          </svg>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="በሰነዱ ውስጥ ይፈልጉ (ለምሳሌ፡ ቋንቋ፣ ፕሬዚዳንት፣ መሬት፣ ፍርድ ቤት፣ አንቀጽ 39)..."
+            class="w-full bg-obsidian-800/90 text-gold-200 placeholder-gold-500/60 text-xs sm:text-sm rounded-xl pl-16 pr-10 py-2.5 gold-border focus:outline-none focus:border-gold-400 transition"
+          />
+          <button id="clearSearchBtn" class="hidden absolute left-2.5 text-xs px-2 py-0.5 rounded bg-gold-500/20 text-gold-300 hover:bg-gold-500/30">
+            አጽዳ
+          </button>
+        </div>
+        <div id="searchStatus" class="hidden text-[11px] text-gold-300 mt-1 px-1"></div>
+      </div>
+
+      <!-- Right: Utility Controls (Font size, View Mode, Bookmarks, Print) -->
+      <div class="flex items-center gap-1.5 sm:gap-2 order-2 md:order-3">
+        <!-- View Toggle -->
+        <button id="viewModeToggle" title="እይታ ቀይር" class="px-2.5 py-2 rounded-xl bg-obsidian-800 gold-border text-xs font-medium text-gold-300 hover:bg-obsidian-700 transition flex items-center gap-1.5">
+          <span id="viewModeLabel">ሙሉ ሰነድ</span>
+        </button>
+
+        <!-- Font Size Controls -->
+        <div class="flex items-center bg-obsidian-800 gold-border rounded-xl overflow-hidden">
+          <button id="fontDecBtn" title="ፊደል አሳንስ" class="px-2.5 py-2 text-xs font-bold text-gold-300 hover:bg-obsidian-700 transition">ሀ-</button>
+          <span class="w-px h-4 bg-gold-500/20"></span>
+          <button id="fontIncBtn" title="ፊደል አሳድግ" class="px-2.5 py-2 text-xs font-bold text-gold-300 hover:bg-obsidian-700 transition">ሀ+</button>
+        </div>
+
+        <!-- Bookmarks Drawer Button -->
+        <button id="bookmarksBtn" title="ዕልባቶች (Bookmarks)" class="relative p-2.5 rounded-xl bg-obsidian-800 gold-border text-gold-300 hover:bg-obsidian-700 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+          </svg>
+          <span id="bookmarkCount" class="hidden absolute -top-1 -right-1 w-4 h-4 rounded-full bg-gold-500 text-obsidian-950 text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <!-- Print Button -->
+        <button onclick="window.print()" title="ሰነዱን አትም" class="hidden sm:flex p-2.5 rounded-xl bg-obsidian-800 gold-border text-gold-300 hover:bg-obsidian-700 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace Container -->
+  <div class="max-w-7xl w-full mx-auto flex-1 flex relative">
+
+    <!-- Sidebar Navigation (Desktop Fixed + Mobile Slide-over) -->
+    <aside id="sidebarDrawer" class="fixed inset-y-0 left-0 z-50 w-80 bg-obsidian-950 border-r border-gold-500/25 transform -translate-x-full lg:translate-x-0 lg:static lg:block transition-transform duration-300 ease-in-out flex flex-col no-print">
+      <div class="p-4 border-b border-gold-500/20 flex items-center justify-between lg:hidden">
+        <span class="font-bold text-gold-300 text-sm">የሰነዱ ዝርዝር ማውጫ</span>
+        <button id="closeSidebarBtn" class="p-2 rounded-lg text-gold-400 hover:bg-obsidian-800">✕</button>
+      </div>
+
+      <!-- Quick Article Jump Dropdown -->
+      <div class="p-4 border-b border-gold-500/20">
+        <label for="quickJumpSelect" class="block text-xs text-gold-400/90 mb-1.5 font-medium">ፈጣን የአንቀጽ መዝለያ (Quick Jump)</label>
+        <select id="quickJumpSelect" class="w-full bg-obsidian-800 text-gold-200 text-xs rounded-xl px-3 py-2.5 gold-border focus:outline-none focus:border-gold-400">
+          <option value="">— አንቀጽ ይምረጡ —</option>
+          <option value="sec-cover">መሸኛ ደብዳቤ (ገጽ 1)</option>
+          <option value="sec-preamble">መግቢያ እና አንቀጽ 1–3 (ምዕራፍ 1 - ቋንቋ)</option>
+          <option value="art-5">↳ አንቀጽ 5፡ ስለ ቋንቋ (5 የሥራ ቋንቋዎች)</option>
+          <option value="sec-ch2-3">አንቀጽ 4–5 (ምዕራፍ 2 እና 3)</option>
+          <option value="art-8">↳ አንቀጽ 8፡ የሕዝብ ሉዓላዊነት</option>
+          <option value="art-10">↳ አንቀጽ 10(3-6)፡ የመብቶች ገደብ መመዘኛዎች</option>
+          <option value="art-39">↳ አንቀጽ 39፡ የብሔረሰቦች መብት</option>
+          <option value="art-40">↳ አንቀጽ 40፡ የመሬት ባለቤትነት (ግል/ወል/መንግሥት)</option>
+          <option value="sec-ch4-5">አንቀጽ 6–7 (ምዕራፍ 4 እና 5)</option>
+          <option value="art-46">↳ አንቀጽ 46፡ 12ቱ የፌዴራል አባል ክልሎች</option>
+          <option value="art-49">↳ አንቀጽ 49፡ የፌዴራል ከተሞች (አዲስ አበባ እና ድሬዳዋ)</option>
+          <option value="sec-ch6">አንቀጽ 8 (ምዕራፍ 6 - ምክር ቤቶች)</option>
+          <option value="art-54">↳ አንቀጽ 54፡ የሕዝብ ተወካዮች ምክር ቤት (550 + 100)</option>
+          <option value="art-57">↳ አንቀጽ 57፡ ሕግ አጸዳደቅ እና መዋቅራዊ ሕግ</option>
+          <option value="art-62">↳ አንቀጽ 62፡ የፌዴሬሽኑ ምክር ቤት ሥልጣን</option>
+          <option value="sec-ch7-8">አንቀጽ 9–10 (ምዕራፍ 7 መሰረዝ እና ምዕራፍ 8 ፕሬዚዳንቱ)</option>
+          <option value="art-69">↳ አንቀጽ 69–71፡ ርዕሰ ብሔር እና መራሄ መንግሥት</option>
+          <option value="art-75">↳ አንቀጽ 75፡ ስለ ምክትል ፕሬዚዳንት</option>
+          <option value="sec-ch9">አንቀጽ 11 (ምዕራፍ 9 - የሕገ መንግሥት ፍርድ ቤት)</option>
+          <option value="art-78">↳ አንቀጽ 78፡ የዳኝነት አካል እና ማጥራት</option>
+          <option value="art-82">↳ አንቀጽ 82–84፡ የሕገ መንግሥት ፍርድ ቤት (9 ዳኞች)</option>
+          <option value="sec-ch10-16">አንቀጽ 12–16 (ምዕራፍ 10–11 እና መሸጋገሪያ)</option>
+          <option value="art-98">↳ አንቀጽ 98፡ የጋራ የታክስና የግብር ሥልጣን</option>
+          <option value="art-105">↳ አንቀጽ 105፡ ሕገ መንግሥቱን ስለማሻሻል (3/4 ክልሎች)</option>
+          <option value="art-15">↳ አንቀጽ 15፡ የመሸጋገሪያ ድንጋጌዎች (2019–2025)</option>
+          <option value="sec-appendix">አባሪ፡ የአንቀጾች ቁጥር ተዛምዶ ሠንጠረዥ (ገጽ 22)</option>
+        </select>
+      </div>
+
+      <!-- Navigation List -->
+      <nav id="sidebarNav" class="flex-1 overflow-y-auto p-3 space-y-1.5">
+        <!-- Populated dynamically by JS -->
+      </nav>
+
+      <!-- Sidebar Footer Summary -->
+      <div class="p-4 border-t border-gold-500/20 bg-obsidian-900/60 text-xs text-gold-400/80 space-y-1">
+        <div class="flex justify-between">
+          <span>የሰነድ ገጾች ብዛት፡</span>
+          <span class="font-bold text-gold-300">22 ገጾች (ሙሉ)</span>
+        </div>
+        <div class="flex justify-between">
+          <span>የተጠቃለለ ቅጂ አንቀጾች፡</span>
+          <span class="font-bold text-gold-300">አንቀጽ 1 – 103</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Backdrop for Mobile Sidebar -->
+    <div id="sidebarBackdrop" class="fixed inset-0 bg-black/75 z-40 hidden lg:hidden no-print"></div>
+
+    <!-- Main Document Reader Area -->
+    <main class="flex-1 min-w-0 px-3 sm:px-6 lg:px-8 py-6 space-y-8">
+
+      <!-- Constitutional Shift Explorer Banner (Interactive Key Highlights) -->
+      <section class="rounded-2xl bg-gradient-to-br from-obsidian-850 via-obsidian-900 to-obsidian-950 p-5 sm:p-6 gold-border-strong no-print">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-[11px] font-semibold bg-gold-500/15 text-gold-300 gold-border mb-2">
+              ዋና ዋና ሕገ መንግሥታዊ ለውጦች ዳሰሳ
+            </span>
+            <h2 class="text-lg sm:text-xl font-bold gold-gradient-text">
+              የ2019 ዓ.ም. የሕገ መንግሥት ማሻሻያ ረቂቅ ቁልፍ ምሰሶዎች
+            </h2>
+          </div>
+          <button id="toggleHighlightsBtn" class="text-xs px-3 py-1.5 rounded-xl bg-obsidian-800 gold-border text-gold-300 hover:bg-obsidian-700 transition">
+            ዝርዝር ደብቅ / አሳይ
+          </button>
+        </div>
+
+        <div id="highlightsGrid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3.5">
+          <!-- Card 1 -->
+          <button onclick="jumpToTarget('art-69')" class="text-right p-4 rounded-xl bg-obsidian-800/80 hover:bg-obsidian-800 gold-border transition group">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-gold-500/20 text-gold-300">አንቀጽ 69 – 75</span>
+              <span class="text-gold-400 group-hover:translate-x-[-3px] transition">←</span>
+            </div>
+            <h3 class="font-bold text-sm text-gold-200 mb-1">ፕሬዚዳንታዊ የአስፈጻሚ ሥርዓት</h3>
+            <p class="text-xs text-gold-400/85 leading-relaxed">
+              ፕሬዚዳንቱ ርዕሰ ብሔር፣ መራሄ መንግሥት፣ የሚኒስትሮች ምክር ቤት ሰብሳቢና የጦር ኃይሎች ጠቅላይ አዛዥ (ከ2 የሥራ ዘመን ገደብ ጋር)።
+            </p>
+          </button>
+
+          <!-- Card 2 -->
+          <button onclick="jumpToTarget('art-5')" class="text-right p-4 rounded-xl bg-obsidian-800/80 hover:bg-obsidian-800 gold-border transition group">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-gold-500/20 text-gold-300">አንቀጽ 5(2)</span>
+              <span class="text-gold-400 group-hover:translate-x-[-3px] transition">←</span>
+            </div>
+            <h3 class="font-bold text-sm text-gold-200 mb-1">5 የፌዴራል የሥራ ቋንቋዎች</h3>
+            <p class="text-xs text-gold-400/85 leading-relaxed">
+              አማርኛ፣ አፋን ኦሮሞ፣ ትግርኛ፣ አፍ ሶማሊ እና አፋር አፍ የፌዴራሉ መንግሥት የሥራ ቋንቋዎች ሆነው ተደንግገዋል።
+            </p>
+          </button>
+
+          <!-- Card 3 -->
+          <button onclick="jumpToTarget('art-54')" class="text-right p-4 rounded-xl bg-obsidian-800/80 hover:bg-obsidian-800 gold-border transition group">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-gold-500/20 text-gold-300">አንቀጽ 54</span>
+              <span class="text-gold-400 group-hover:translate-x-[-3px] transition">←</span>
+            </div>
+            <h3 class="font-bold text-sm text-gold-200 mb-1">ቅይጥ ትይዩ የምርጫ ሥርዓት</h3>
+            <p class="text-xs text-gold-400/85 leading-relaxed">
+              በየ6 ዓመቱ ምርጫ፤ እስከ 550 በአብላጫ ድምጽ (ቢያንስ 20 ለአነስተኛ ብሔረሰቦች) እና እስከ 100 በተመጣጣኝ ውክልና።
+            </p>
+          </button>
+
+          <!-- Card 4 -->
+          <button onclick="jumpToTarget('art-82')" class="text-right p-4 rounded-xl bg-obsidian-800/80 hover:bg-obsidian-800 gold-border transition group">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-gold-500/20 text-gold-300">አንቀጽ 78 – 84</span>
+              <span class="text-gold-400 group-hover:translate-x-[-3px] transition">←</span>
+            </div>
+            <h3 class="font-bold text-sm text-gold-200 mb-1">የፌዴራል ሕገ መንግሥት ፍርድ ቤት</h3>
+            <p class="text-xs text-gold-400/85 leading-relaxed">
+              9 ዳኞች (ርዕሰ ፍትሕን ጨምሮ) ለ10 ዓመት የማይታደስ ዘመን የሚሾሙበት የበላይ የሕገ መንግሥት ዳኝነት አካል።
+            </p>
+          </button>
+
+          <!-- Card 5 -->
+          <button onclick="jumpToTarget('art-40')" class="text-right p-4 rounded-xl bg-obsidian-800/80 hover:bg-obsidian-800 gold-border transition group">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-gold-500/20 text-gold-300">አንቀጽ 40(3)</span>
+              <span class="text-gold-400 group-hover:translate-x-[-3px] transition">←</span>
+            </div>
+            <h3 class="font-bold text-sm text-gold-200 mb-1">የመሬት ባለቤትነት መብት</h3>
+            <p class="text-xs text-gold-400/85 leading-relaxed">
+              የገጠርም ሆነ የከተማ መሬት በግል፣ በወል ወይም በመንግሥት ባለቤትነት መብት ሊያዝ እንደሚችል ተደንግጓል።
+            </p>
+          </button>
+
+          <!-- Card 6 -->
+          <button onclick="jumpToTarget('art-46')" class="text-right p-4 rounded-xl bg-obsidian-800/80 hover:bg-obsidian-800 gold-border transition group">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-xs font-bold px-2 py-0.5 rounded bg-gold-500/20 text-gold-300">አንቀጽ 46 እና 49</span>
+              <span class="text-gold-400 group-hover:translate-x-[-3px] transition">←</span>
+            </div>
+            <h3 class="font-bold text-sm text-gold-200 mb-1">12 ክልሎች እና የፌዴራል ከተሞች</h3>
+            <p class="text-xs text-gold-400/85 leading-relaxed">
+              12ቱ ክልሎች በሕገ መንግሥቱ ተዘርዝረዋል፤ የድሬዳዋ ከተማ አስተዳደር ራስ ገዝነትና የአዲስ አበባ-ኦሮሚያ ግንኙነት ተካተዋል።
+            </p>
+          </button>
+        </div>
+      </section>
+
+      <!-- Active Chapter Filter Bar (Shown when in Chapter View mode) -->
+      <div id="chapterFilterBar" class="hidden flex-wrap items-center justify-between gap-3 p-4 rounded-2xl bg-obsidian-850 gold-border no-print">
+        <div class="flex items-center gap-2 text-sm">
+          <span class="text-gold-400">የተመረጠ ክፍል፡</span>
+          <strong id="activeChapterTitle" class="text-gold-200"></strong>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="prevSectionBtn" class="px-3 py-1.5 rounded-xl bg-obsidian-800 gold-border text-xs text-gold-300 hover:bg-obsidian-700">← ቀዳሚ ክፍል</button>
+          <button id="nextSectionBtn" class="px-3 py-1.5 rounded-xl bg-obsidian-800 gold-border text-xs text-gold-300 hover:bg-obsidian-700">ቀጣይ ክፍል →</button>
+        </div>
+      </div>
+
+      <!-- Full Document Container (Rendered cleanly with complete 22-page fidelity) -->
+      <div id="documentContainer" class="space-y-8 doc-text-scale">
+        <!-- Populated with complete 22-page Amharic text by JS -->
+      </div>
+
+      <!-- Interactive Article Renumbering Concordance Lookup Tool (Page 22 Appendix Helper) -->
+      <section id="sec-appendix-tool" class="rounded-2xl bg-obsidian-850 p-5 sm:p-6 gold-border-strong no-print">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-gold-500/20 text-gold-300">ገጽ 22 አባሪ መፈለጊያ</span>
+            <h3 class="text-base sm:text-lg font-bold text-gold-200 mt-1">የቀድሞና አዲስ የአንቀጽ ቁጥር ማነጻጸሪያ (Article Concordance Lookup)</h3>
+          </div>
+          <div class="flex items-center gap-2">
+            <input
+              id="articleLookupInput"
+              type="number"
+              min="1"
+              max="106"
+              placeholder="የቀድሞ አንቀጽ ቁጥር (1-106)..."
+              class="w-48 bg-obsidian-900 text-gold-200 placeholder-gold-500/60 text-xs sm:text-sm rounded-xl px-3 py-2 gold-border focus:outline-none focus:border-gold-400"
+            />
+          </div>
+        </div>
+        <div id="articleLookupResult" class="p-3.5 rounded-xl bg-obsidian-900/90 gold-border text-xs sm:text-sm text-gold-300">
+          የቀድሞውን የ1987 ዓ.ም. ሕገ መንግሥት አንቀጽ ቁጥር (ከ1 እስከ 106) ያስገቡና በተጠቃለለው ቅጂ ያገኘውን አዲስ ቁጥር ወዲያውኑ ይመልከቱ።
+        </div>
+      </section>
+
+      <!-- Document Footer -->
+      <footer class="rounded-2xl bg-obsidian-950 p-6 gold-border text-center space-y-2 text-xs text-gold-400/80">
+        <p class="font-bold text-gold-300 text-sm">የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ — የፌዴሬሽን ምክር ቤት</p>
+        <p>የሕገ መንግሥት ማሻሻያ ረቂቅ ቁጥር 1/2019 (ገጽ 1 እስከ ገጽ 22 ሙሉ ይዘት)</p>
+        <p class="text-[11px] text-gold-500/70">አዲስ አበባ • 2019 ዓ.ም.</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Bookmarks Modal Drawer -->
+  <div id="bookmarksModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4 no-print">
+    <div class="bg-obsidian-900 gold-border-strong rounded-2xl max-w-lg w-full p-5 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between border-b border-gold-500/25 pb-3">
+        <h3 class="text-base sm:text-lg font-bold text-gold-200">የተመዘገቡ ዕልባቶች (Saved Bookmarks)</h3>
+        <button id="closeBookmarksBtn" class="p-1.5 rounded-lg text-gold-400 hover:bg-obsidian-800">✕</button>
+      </div>
+      <div id="bookmarksList" class="max-h-80 overflow-y-auto space-y-2 text-sm">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastNotification" class="fixed bottom-5 left-5 z-50 hidden px-4 py-2.5 rounded-xl bg-obsidian-850 gold-border-strong text-xs sm:text-sm text-gold-200 shadow-2xl transition-opacity duration-300 no-print">
+  </div>
+
+  <script>
+    /**
+     * COMPLETE, UNABRIDGED 22-PAGE DOCUMENT DATA
+     * Every single word, clause, number, and page marker from the PDF is preserved verbatim.
+     */
+    const CONSTITUTION_SECTIONS = [
+      {
+        id: 'sec-cover',
+        badge: 'ገጽ 1 • መሸኛ ደብዳቤ',
+        title: 'የፌዴሬሽን ምክር ቤት መሸኛ ደብዳቤ',
+        subtitle: 'ለኢ.ፌ.ዲ.ሪ ሕዝብ ተወካዮች ምክር ቤት — ቁጥር 10/4/2/145 | ቀን 10/03/2014 (109/03/2014)',
+        blocks: [
+          {
+            id: 'cover-header',
+            page: 'ገጽ 1',
+            heading: 'የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የፌዴሬሽን ምክር ቤት',
+            subheading: 'The House of Federation of the Federal Democratic Republic of Ethiopia',
+            paragraphs: [
+              'ቁጥር (No.): 10/4/2/145',
+              'ቀን (Date): 10/03/2014',
+              'ለኢ.ፌ.ዲ.ሪ ሕዝብ ተወካዮች ምክር ቤት — አዲስ አበባ',
+              'ጉዳዩ፡- የሕገ መንግሥት ማሻሻያ ሐሳብን በተመለከተ'
+            ]
+          },
+          {
+            id: 'cover-body',
+            page: 'ገጽ 1',
+            heading: 'የመሸኛ ደብዳቤው ሙሉ ይዘት',
+            paragraphs: [
+              'ላለፉት አራት ዓመታት ሲካሄድ የነበረው የሀገራዊ ምክክር ሂደት ተጠናቆ፣ የምክክር ኮሚሽኑ ምክረ ሐሳቦቹን ለሕዝብ ተወካዮች ምክር ቤት በይፋ ማስረከቡ ይታወሳል፡፡ የኢ.ፌ.ዲ.ሪ ሕዝብ ተወካዮች ምክር ቤትም ከምክክር ኮሚሽኑ የተረከባቸውን እና ሕገ መንግሥቱን የሚመለከቱ መሠረታዊ ምክረ ሃሳቦች እንደ አግባብነቱ ተግባራዊ እንዲደረጉ ለፌዴሬሽን ምክር ቤት ልኳል፡፡',
+              'የፌዴሬሽን ምክር ቤትም በቀረቡት ሐሳቦች ላይ አስፈላጊውን ውይይት በማድረግ፣ በኢ.ፌ.ዲ.ሪ ሕገ መንግሥት አንቀጽ 104 መሠረት የሕገ መንግሥት ማሻሻያ ሐሳብ አመንጭቷል፡፡ በዚህም መሠረት ምክር ቤቱ ያመነጨውን የሕገ መንግሥት ማሻሻያ ሐሳብ፣ በሕገ መንግሥቱ አንቀጽ 105(1) እና (2) መሠረት ውሳኔ እንዲሰጥበት ከዚህ ደብዳቤ ጋር አባሪ አድርገን ልከናል፡፡',
+              'ስለሆነም ከላይ የተጠቀሱት ምክር ቤቶች በቀረበው የሕገ መንግሥት ማሻሻያ ሐሳብ ላይ ተወያይተው ውሳኔ እንዲሰጡ እና ውሳኔው የተላለፈበትን ቃለ ጉባኤ አያይዘው ለፌዴሬሽን ምክር ቤት ውሳኔያቸውን እንዲያሳውቁ በአክብሮት እየጠየቅን፣ የሕገ መንግሥት ማሻሻያ ሐሳብ ሰነድ አንድ ጥራዝ አባሪ አድርገን የላክን መሆኑን እንገልጻለን።',
+              'ከሰላምታ ጋር — የፌዴሬሽን ምክር ቤት አፈ ጉባኤ',
+              'አድራሻ፡ ስልክ 011-1-223322 / 011-1-242304 / 011-1-242303 | ፋክስ 011-1-242309 | ፖ.ሣ.ቁ (P.O.Box) 20212/1000 | E-mail: hofethiopia@gmail.com | Web Site: https://www.hofethiopia.gov.et | አዲስ አበባ (Addis Ababa)'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'sec-preamble',
+        badge: 'ገጽ 2 – 3 • መግቢያ እና አንቀጽ 1–3',
+        title: 'መግቢያ፣ አጭር ርዕስ እና ምዕራፍ አንድ (ቋንቋ)',
+        subtitle: 'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ማሻሻያ ረቂቅ ቁጥር 1/2019',
+        blocks: [
+          {
+            id: 'draft-preamble',
+            page: 'ገጽ 2',
+            heading: 'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ማሻሻያ ረቂቅ ቁጥር 1/2019',
+            paragraphs: [
+              'ከ1987 ጀምሮ በሥራ ላይ የቆየውን የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ከሀገሪቱ የፖለቲካ፣ የማኅበራዊና የኢኮኖሚ ዕድገትና ለውጦች ጋር ተጣጥሞ እንዲቀጥል ማሻሻል አስፈላጊ ሆኖ በመገኘቱ፤',
+              'በሃገራዊ ምክክር በየደረጃው በስፋት ውይይት የተደረገባቸውን እና በሃገራዊ ምክክር ኮሚሽኑ ተለይተው የቀረቡ የሕገ መንግሥት ማሻሻያ ምክረ ሃሳቦችን ተግባራዊ ማድረግ በማስፈለጉ፤',
+              'የቀረቡ ምክረ ሃሳቦች ተግባራዊ መሆን ሃገራዊ መግባባትን፣ ሕገ መንግስታዊነትን እና የሕገ መንግሥቱን ቅቡልነትን ከፍ ለማድረግ ያለውን ፋይዳ ከግምት በማስገባት፤',
+              'በኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት አንቀጽ 104 መሠረት ከዚህ በታች የተዘረዘሩት የሕገ መንግሥት ማሻሻያ ሃሳብ ረቂቅ ድንጋጌዎች፤ በፌደሬሽን ምክር ቤት ሁለት ሶስተኛ ድምጽ ተደግፈው ለውይይት እና ለውሳኔ የሕገ መንግስቱ መሻሻል ለሚመለከታቸው ክፍሎች እንዲቀርቡ ተዘጋጅተዋል።'
+            ]
+          },
+          {
+            id: 'art-1',
+            page: 'ገጽ 2',
+            heading: '1. አጭር ርዕስ',
+            paragraphs: [
+              'ይህ ሕግ “የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ማሻሻያ ቁጥር 1/2019” ተብሎ ሊጠቀስ ይችላል።'
+            ]
+          },
+          {
+            id: 'art-2',
+            page: 'ገጽ 2',
+            heading: '2. በሕገ መንግሥቱ መግቢያ ላይ የተደረገ ማሻሻያ',
+            paragraphs: [
+              '1/ የሕገ መንግሥቱ መግቢያ የመጀመሪያ ሐረግ ላይ የተመለከተው “እኛ የኢትዮጵያ ብሔሮች፣ ብሔረሰቦች፣ ሕዝቦች” የሚለው ሐረግ ተሰርዞ “እኛ፣ የሕብረ-ብሔራዊት ኢትዮጵያ ሕዝብ” በሚል ተተክቷል።',
+              '2/ የሕገ መንግሥቱ መግቢያ ሦስተኛ ሐረግ ላይ የተመለከተው “የብሔር/ብሔረሰብ” የሚለው ሐረግ ተሰርዞ “የብሔረሰብ” በሚል ተተክቷል፡፡',
+              '3/ የሕገ መንግሥቱ መግቢያ አራተኛ ሐረግ ላይ የተመለከተው “ብሔር፣ ብሔረሰቦችና ሕዝቦች” የሚለው ሐረግ ተሰርዞ “ብሔረሰቦች” በሚል ተተክቷል።'
+            ]
+          },
+          {
+            id: 'art-5',
+            page: 'ገጽ 2 – 3',
+            heading: '3. በሕገ መንግሥቱ ምዕራፍ አንድ ሥር የተደረጉ ማሻሻያዎች (አንቀጽ 3 እና አንቀጽ 5)',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ አንድ እንደሚከተለው ተሻሽሏል፦',
+              '1/ በሕገ መንግሥቱ አንቀጽ 3 ንዑስ አንቀጽ 2 ላይ የተመለከተው “የኢትዮጵያ ብሔሮች፣ ብሔረሰቦች፣ ሕዝቦች” የሚለው ሐረግ ተሰርዞ “የኢትዮጵያ ብሔረሰቦች” በሚል ተተክቷል፡፡',
+              '2/ የሕገ መንግሥቱ አንቀጽ 5 (2) እንደሚከተለው ተሻሽሎ አዲስ ንዑስ አንቀፅ (3) ተጨምሯል። በሕገ መንግሥቱ አንቀፅ 5 ንዑስ አንቀፅ (3) የነበረው ወደ ንዑስ አንቀጽ (4) ተሸጋሽጓል። ፦',
+              'አንቀጽ 5 ስለ ቋንቋ',
+              '2/ አማርኛ፤ አፋን ኦሮሞ፣ ትግርኛ፣ አፍ ሶማሊ እና አፋር አፍ የፌዴራሉ መንግሥት የሥራ ቋንቋዎች ሆነው ያገለግላሉ፤ የፌዴራል መንግሥት የሥራ ቋንቋዎች አጠቃቀም ዝርዝር ጉዳይ በሕግ ይደነገጋል።',
+              '3/ የፌዴራል መንግሥት ልሳነ ብዝኀነትን ለማበረታታት፣ የኢትዮጵያ ቋንቋዎችን ደረጃ ለማሳደግ እና ለሀገር ግንባታ የተሻለ ሚና እንዲጫወቱ ለማስቻል የሚያግዝ ስልት ይቀይሳል፣ ፖሊሲ ያወጣል፣ ከክልሎች ጋር በትብብር የፖሊሲውን ትግበራ ይከታተላል፡፡',
+              '4/ የፌዴሬሽኑ አባሎች የየራሳቸውን የሥራ ቋንቋ በሕግ ይወስናሉ።'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'sec-ch2-3',
+        badge: 'ገጽ 3 – 5 • አንቀጽ 4–5',
+        title: 'ምዕራፍ ሁለት እና ምዕራፍ ሦስት (ሉዓላዊነት፣ መብቶች እና መሬት)',
+        subtitle: 'አንቀጽ 8፣ 10፣ 25፣ 34፣ 38፣ 39፣ 40፣ 41 እና 43',
+        blocks: [
+          {
+            id: 'art-8',
+            page: 'ገጽ 3',
+            heading: '4. በሕገ መንግሥቱ ምዕራፍ ሁለት ሥር የተደረጉ ማሻሻያዎች — አንቀጽ 8 የሕዝብ ሉዓላዊነት',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ ሁለት ተሻሽሏል፦',
+              '1/ የሕገ መንግሥቱ አንቀጽ 8 ተሰርዞ በሚከተለው አዲስ አንቀጽ 8 ተተክቷል፦',
+              'አንቀጽ 8 የሕዝብ ሉዓላዊነት',
+              '1/ የሕብረ-ብሔራዊት ኢትዮጵያ ሕዝብ የሉዓላዊ ሥልጣን ባለቤት ነው፡፡',
+              '2/ ይህ ሕገ መንግሥት የሕዝብ ሉዓላዊነት መግለጫ ነው፡፡',
+              '3/ የሕዝብ ሉዓላዊነት የሚገለጸው በዚህ ሕገ መንግሥት መሰረት በሚመርጧቸው ተወካዮቻቸውና በቀጥታ በሚያደርጉት ዴሞክራሲያዊ ተሳትፎ አማካይነት ይሆናል።'
+            ]
+          },
+          {
+            id: 'art-10',
+            page: 'ገጽ 3 – 4',
+            heading: 'አንቀጽ 10 ንዑስ አንቀጽ (3) እስከ (6) — በመብቶች ላይ የሚጣል ገደብ መመዘኛዎች',
+            paragraphs: [
+              '2/ ከሕገ መንግሥቱ አንቀጽ 10 ንዑስ አንቀጽ (2) ቀጥሎ የሚከተሉት አዲስ ንዑስ አንቀጽ (3)፣ (4)፣ (5) እና (6) ተጨምረዋል፦',
+              '3/ በዚህ ሕገ መንግሥት እውቅና የተሰጣቸው መብቶች በዴሞክራሲያዊ ማህበረሰብ ውስጥ ተቀባይነት ያለውን ዓላማ ለማስፈፀም አስፈላጊ እስከሆነ ድረስ፣ ተመጣጣኝ እና ምክንያታዊ ገደብ ሊጣልባቸው ይችላል።',
+              '4/ በሕገ መንግሥታዊ መብቶች ላይ የሚጣል ገደብ ተቀባይነት የሚኖረው፣ ገደቡን አስፈላጊ የሚያደርገው ዓላማ አነስተኛ የመብት ጫና በሚያስከትሉ ሌሎች አማራጮች ሊሳካ የማይችል ሲሆን ብቻ ነው፡፡',
+              '5/ በዚህ ሕገ መንግሥት እውቅና በተሰጣቸው መብቶች ላይ የሚጣል ገደብ በግልፅ በሕግ የተደነገገ ሊሆን ይገባል።',
+              '6/ በዚህ ሕገ መንግሥት እውቅና በተሰጣቸው መብቶች ላይ የሚጣል ገደብ በባለመብቶች ላይ የሚያስከትለው አሉታዊ ውጤት እና የሚያስገኘው ሕዝባዊ ጥቅም የተመጣጠነ ሊሆን ይገባል። በመብት ላይ የሚጣል ገደብ የሚያስከትለው ጫና የመብት ገደቡ ከሚያስገኘው ሕዝባዊ ጠቀሜታ የበለጠ ከሆነ የመብት ገደቡ ተቀባይነት አይኖረውም።'
+            ]
+          },
+          {
+            id: 'art-39',
+            page: 'ገጽ 4',
+            heading: '5. በሕገ መንግሥቱ ምዕራፍ ሦስት ሥር የተደረጉ ማሻሻያዎች — አንቀጽ 25፣ 34፣ 38 እና አንቀጽ 39 የብሔረሰቦች መብት',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ ሦስት እንደሚከተለው ተሻሽሏል፦',
+              '1/ በሕገ መንግሥቱ አንቀጽ 25 ላይ የተመለከተው “በብሔር፣ ብሔረሰብ” የሚለው ሐረግ ተሰርዞ “በብሔረሰብ” በሚል ተተክቷል።',
+              '2/ በሕገ መንግሥቱ አንቀጽ 34 ንዑስ አንቀጽ (1) ላይ የተመለከተው “በብሔር፣” የሚለው ቃል ተሰርዟል።',
+              '3/ በሕገ መንግሥቱ አንቀጽ 38 ንዑስ አንቀጽ (1) ላይ የተመለከተው “በብሔር፣” የሚለው ቃል ተሰርዟል፡፡',
+              '4/ የሕገ መንግሥቱ አንቀጽ 39 ተሰርዞ በሚከተለው አዲስ አንቀጽ 39 ተተክቷል፦',
+              'አንቀጽ 39 የብሔረሰቦች መብት',
+              '1/ ማንኛውም የኢትዮጵያ ብሔረሰብ የራሱን ዕድል በራሱ የመወሰን መብቱ የተጠበቀ ነው፡፡',
+              '2/ ማንኛውም የኢትዮጵያ ብሔረሰብ በቋንቋው የመናገር፣ የመጻፍ፣ ቋንቋውን የማሳደግ እና ባሕሉን የመግለጽ፣ የማዳበርና የማስፋፋት እንዲሁም ታሪኩን የመንከባከብ መብት አለው፡፡',
+              '3/ ማንኛውም የኢትዮጵያ ብሔረሰብ ራሱን የማስተዳደር ሙሉ መብት አለው፡፡ ይህ መብት ብሔረሰቡ በሰፈረበት መልክዓ ምድር ራሱን የሚያስተዳድርበት መንግሥታዊ ተቋማት የማቋቋም እንዲሁም በክልልና በፌዴራል አስተዳደሮች ውስጥ ሚዛናዊ ውክልና የማግኘት መብትን ያጠቃልላል።',
+              '4/ በዚህ ሕገ መንግሥት ውስጥ “ብሔረሰብ” ማለት ከዚህ ቀጥሎ የተገለጸውን ባህርይ የሚያሳይ ማኅበረሰብ ነው። ሰፋ ያለ የጋራ ጠባይ የሚያንጸባርቅ ባሕል ወይም ተመሳሳይ ልምዶች ያላቸው፣ ሊግባቡበት የሚችሉበት የጋራ ቋንቋ ያላቸው፣ የጋራ ወይም የተዛመደ ሕልውና አለን ብለው የሚያምኑ፣ የሥነ ልቦና አንድነት ያላቸውና በአብዛኛው በተያያዘ መልክዓ ምድር የሚኖሩ ሰዎችን ያቀፈ ማኅበረሰብ ነው፡፡'
+            ]
+          },
+          {
+            id: 'art-40',
+            page: 'ገጽ 4 – 5',
+            heading: 'አንቀጽ 40 (የንብረት እና የመሬት ባለቤትነት መብት)፣ አንቀጽ 41(8) እና አንቀጽ 43(1)',
+            paragraphs: [
+              '5/ የሕገ መንግሥቱ አንቀጽ 40 ንዑስ አንቀጽ (3) እና (8) ተሰርዘው በሚከተሉት አዲስ ንዑስ አንቀጽ (3) እና (8) ተተክተዋል፦',
+              '3/ የገጠርም ሆነ የከተማ መሬት በግል፣ በወል ወይም በመንግሥት ባለቤትነት መብት ሊያዝ ይችላል። የግል፣ የወል እና የመንግሥት የባለቤትነት እና የይዞታ መብትን ያካተተ የመሬት ስሪት አስተዳደር በመዋቅራዊ ሕግ ይደነገጋል፡፡',
+              '8/ የግል ንብረት ባለቤትነት መብት እንደተጠበቀ ሆኖ፣ መንግሥት ለሕዝብ ጥቅም አስፈላጊ ሆኖ ሲያገኘው ተመጣጣኝ እና በቂ ካሳ በቅድሚያ በመክፈል የግል ንብረትን ለመውሰድ ይችላል። ለሕዝብ ጥቅም ሲባል የግል ንብረት ሊወሰድ የሚችልበት ሥርዓት፣ ቀልጣፋ እና ተደራሽ የአቤቱታ ሥርዓትን ባካተተ መልኩ በሕግ ይደነገጋል።',
+              '6/ የሕገ መንግሥቱ አንቀጽ 40 ንዑስ አንቀጽ (5) ላይ የተመለከተው “ዘላን” የሚለው ቃል ተሰርዞ “አርብቶ አደሮች” በሚል ተተክቷል።',
+              '7/ የሕገ መንግሥቱ አንቀጽ 40 ንዑስ አንቀጽ (6) ተሰርዟል፤ የዚሁ አንቀፅ ንዑስ አንቀጽ (7) እና (8) እንደ ቅደም ተከተላቸው ንዑስ አንቀጽ (6) እና (7) ሆነው ተሸጋሽገዋል።',
+              '8/ የሕገ መንግሥቱ አንቀጽ 41 ንዑስ አንቀጽ (8) ላይ የተመለከተው “ዘላን” የሚለው ቃል ተሰርዞ “አርብቶ አደሮች” በሚል ተተክቷል።',
+              '9/ በሕገ መንግሥቱ አንቀጽ 43 ንዑስ አንቀጽ (1) ላይ የተመለከተው “ብሔሮች፣ ብሔረሰቦች፣ ሕዝቦች” የሚለው ሐረግ ተሰርዞ “ብሔረሰቦች” በሚል ተተክቷል።'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'sec-ch4-5',
+        badge: 'ገጽ 5 – 7 • አንቀጽ 6–7',
+        title: 'ምዕራፍ አራት እና ምዕራፍ አምስት (ክልሎች፣ የፌዴራል ከተሞች እና የሥልጣን ክፍፍል)',
+        subtitle: 'አንቀጽ 46፣ 48፣ 49 (አዲስ አበባ እና ድሬዳዋ)፣ 50፣ 51 እና 52',
+        blocks: [
+          {
+            id: 'art-46',
+            page: 'ገጽ 5 – 6',
+            heading: '6. በሕገ መንግሥቱ ምዕራፍ አራት ሥር የተደረጉ ማሻሻያዎች — አንቀጽ 46 የፌዴራል መንግሥት አባላት',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ አራት እንደሚከተለው ተሻሽሏል፦',
+              '1/ የሕገ መንግሥቱ አንቀጽ 46 እና 47 ተሰርዘው በሚከተለው አዲስ አንቀጽ 46 ተተክተዋል፦',
+              'አንቀጽ 46 የፌዴራል መንግሥት አባላት',
+              '1/ የፌዴራሉ መንግሥት በክልሎች የተዋቀረ ነው፡፡',
+              '2/ የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ አባላት የሚከተሉት ናቸው፤',
+              'ሀ) የትግራይ ክልል',
+              'ለ) የአፋር ክልል',
+              'ሐ) የአማራ ክልል',
+              'መ) የኦሮሚያ ክልል',
+              'ሠ) የሱማሌ ክልል',
+              'ረ) የቤንሻንጉል/ጉሙዝ ክልል',
+              'ሰ) የጋምቤላ ክልል',
+              'ሸ) የሐረሪ ክልል',
+              'ቀ) የሲዳማ ክልል',
+              'በ) የደቡብ ኢትዮጵያ ክልል',
+              'ተ) የደቡብ ምዕራብ ኢትዮጵያ ክልል',
+              'ቸ) የማዕከላዊ ኢትዮጵያ ክልል',
+              '3/ በሕዝብ ፍላጎት መሰረት አስተዳደራዊ አመቺነትን፣ ኢኮኖሚያዊ የልማት አቅም፣ የሕዝብ አሰፋፈር እና ታሪካዊ ትሥሥርን ባመዛዘነ መልኩ አዲስ ክልል ሊቋቋም የሚችልበት ሥርዓት በመዋቅራዊ ሕግ ይደነገጋል። ሕጋዊ ሥርዓቱን ተከትሎ የሚፈጠር አዲስ ክልል ጥያቄ ማቅረብ ሳያስፈልገው በቀጥታ የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ አባል ተደርጎ ይቆጠራል፣ አዲስ የተፈጠረው ክልል ሕገ መንግሥታዊ ማሻሻያ ማድረግ ሳያስፈልግ በዚህ አንቀጽ የክልሎች ዝርዝር ተካቶ በነጋሪት ጋዜጣ ይታወጃል።',
+              '4/ የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ አባላት እኩል መብትና ሥልጣን አላቸው።'
+            ]
+          },
+          {
+            id: 'art-49',
+            page: 'ገጽ 6',
+            heading: 'አንቀጽ 48(1) እና አንቀጽ 49 — የፌዴራል ከተሞች (አዲስ አበባ እና ድሬዳዋ)',
+            paragraphs: [
+              '2/ በሕገ መንግሥቱ አንቀጽ 48 ንዑስ አንቀጽ (1) ላይ የተመለከተው “የክልሎችን ወሰን” የሚለው ሐረግ “የክልሎችን የአስተዳደር ወሰን” በሚል ተተክቷል።',
+              '3/ የሕገ መንግሥቱ አንቀጽ 49 ርዕስ “ርዕሰ ከተማ” የሚለው ተሰርዞ “የፌዴራል ከተሞች” በሚል ተተክቷል።',
+              '4/ የሕገ መንግሥቱ አንቀጽ 49 ንዑስ አንቀጽ (5) ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦',
+              '5/ የአገልግሎት አቅርቦት ወይም የተፈጥሮ ሃብት አጠቃቀምን፣ መሰረተ ልማት እና ፀጥታን የመሳሰሉትን ጉዳዮች በተመለከተ፣ እንዲሁም አዲስ አበባ በኦሮሚያ ክልል መሃል የሚገኝ በመሆኑ እና የኦሮሚያ ክልል ርዕሰ ከተማ አዲስ አበባ በመሆኑ የሚነሱ የኦሮሚያ ክልል እና የአዲስ አበባን ከተማ አስተዳደርን የሚያስተሣሥሩ ጉዳዮችን በተመለከተ የጋራ ተጠቃሚነትን የሚያጎለብት አሰራር በሕግ ይወሰናል።',
+              '5/ ከሕገ መንግሥቱ አንቀጽ 49 ንዑስ አንቀጽ (5) ቀጥሎ የሚከተሉት አዲስ ንዑስ አንቀጽ (6)፣ (7)፣ (8) እና (9) ተጨምረዋል፦',
+              '6/ የድሬዳዋ ከተማ አስተዳደር ራሱን በራሱ የማስተዳደር ሙሉ ሥልጣን ይኖረዋል። ዝርዝሩ በሕግ ይወሰናል።',
+              '7/ የድሬዳዋ ከተማ አስተዳደር ተጠሪነቱ ለፌዴራል መንግሥት ይሆናል።',
+              '8/ የድሬዳዋ ከተማ ነዋሪዎች በዚህ ሕገ መንግሥት በተደነገገው መሠረት በፌዴራሉ የሕዝብ ተወካዮች ምክር ቤት ይወከላሉ።',
+              '9/ የድሬዳዋ ከተማ አስተዳደር ከኦሮሚያ እና ከሶማሌ ክልሎች ጋር በጋራ ጥቅም ላይ በመመሥረት በመሰረተ ልማት፣ በሰላምና ጸጥታ፣ በኢኮኖሚ እና ሌሎች መሰል ጉዳዮች ላይ የሚተባበሩበት የአሰራር ሥርዓት ይኖረዋል። የዚህ ሥርዓት ዝርዝር አፈጻጸም በሕግ ይወሰናል።'
+            ]
+          },
+          {
+            id: 'art-50-52',
+            page: 'ገጽ 7',
+            heading: '7. በሕገ መንግሥቱ ምዕራፍ አምስት ሥር የተደረጉ ማሻሻያዎች — አንቀጽ 50፣ 51 እና 52',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ አምስት እንደሚከተለው ተሻሽሏል፦',
+              '1/ ከሕገ መንግሥቱ አንቀጽ 50 ንዑስ አንቀጽ (4) ቀጥሎ የሚከተለው አዲስ ንዑስ አንቀጽ (5) ተጨምሮ የዚሁ አንቀጽ ንዑስ አንቀጽ (5)፣ (6)፣ (7)፣ (8) እና (9) እንደ ቅደም ተከተላቸው ንዑስ አንቀጽ (6)፣ (7)፣ (8)፣ (9) እና (10) ሆነው ተሸጋሽገዋል።',
+              '5/ ከክልል በታች ያሉ የአካባቢ አስተዳደሮች የዴሞክራሲያዊ ተጠያቂነት መርህ ያከበሩ፤ ለሕዝብ ቅርብና ተደራሽ የሆነ የልማትና አገልግሎት ማዕከል ሆነው፣ በየክልሉ ያለውን ነባራዊ ሁኔታ ታሳቢ ባደረገ መልኩ ይደራጃሉ። የአካባቢ አስተዳደርን ለመደገፍና ለማጠናከር የሚያግዝ ሥርዓት በመዋቅራዊ ሕግ ይደነገጋል።',
+              '2/ የሕገ መንግሥቱ አንቀጽ 51 ንዑስ አንቀጽ (6) ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦',
+              '6/ የሀገርና የሕዝብ የመከላከያና የደህንነት እንዲሁም የፌዴራል መንግሥት የፖሊስ ኃይል ያደራጃል፤ ይመራል። ክልሎች ከሀገር አቀፍ የፖሊስ መመዘኛዎች እና ማዕቀፍ ጋር በተጣጣመ መንገድ የፖሊስ ኃይል ማደራጀታቸውን ይቆጣጠራል።',
+              '3/ በሕገ መንግሥቱ አንቀጽ 51 ንዑስ አንቀጽ (11) ላይ የተመለከተው “ድንበር” የሚለው ቃል ተሰርዞ “የአስተዳደር ወሰን” በሚል ሐረግ ተተክቷል።',
+              '4/ የሕገ መንግሥቱ አንቀጽ 52 ንዑስ አንቀጽ (2) ተራ ፊደል (ሰ) ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦',
+              'ሰ) የፌዴራሉ መንግሥት በሚያወጣው ሀገር አቀፍ የፖሊስ መመዘኛዎች እና ማዕቀፍ መሠረት የክልል የፖሊስ ኃይል ያደራጃል፤ ይመራል፤ የክልሉን ሰላምና ጸጥታ ያስጠብቃል።'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'sec-ch6',
+        badge: 'ገጽ 7 – 12 • አንቀጽ 8',
+        title: 'ምዕራፍ ስድስት (የሕዝብ ተወካዮች ምክር ቤት እና የፌዴሬሽን ምክር ቤት)',
+        subtitle: 'አንቀጽ 54፣ 55፣ 57 (መዋቅራዊ ሕግ)፣ 58፣ 60፣ 61፣ 62፣ 64 እና 67',
+        blocks: [
+          {
+            id: 'art-54',
+            page: 'ገጽ 7 – 8',
+            heading: '8. በሕገ መንግሥቱ ምዕራፍ ስድስት ሥር የተደረጉ ማሻሻያዎች — አንቀጽ 54 የሕዝብ ተወካዮች ምክር ቤት አባላት',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ ስድስት እንደሚከተለው ተሻሽሏል፦',
+              '1/ የሕገ መንግሥቱ አንቀጽ 54 ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦',
+              'አንቀጽ 54 የሕዝብ ተወካዮች ምክር ቤት አባላት',
+              '1/ የሕዝብ ተወካዮች ምክር ቤት አባላት፤ ሁሉ አቀፍ፣ ነጻ፣ ቀጥተኛ፣ ትክክለኛ በሆነና ድምጽ በሚስጥር በሚሰጥበት ሥርዓት በየስድስት ዓመቱ በሕዝብ ይመረጣሉ።',
+              '2/ የምክር ቤቱ አባላት በአንድ የምርጫ ክልል ውስጥ ከሌሎች ተወዳዳሪዎች መካከል አብላጫ ድምጽ ያገኘ ተወዳዳሪ አሸናፊ በሚሆንበት የምርጫ ሥርዓት እና መላ ሀገሪቱን እንደ አንድ የምርጫ ክልል በመውሰድ የሚደረግ የተመጣጣኝ ውክልና የምርጫ አካሄድን ባጣመረ የቅይጥ ትይዩ የምርጫ ሥርዓት ይመረጣሉ። የተለየ ውክልና ያስፈልጋቸዋል ተብሎ የታመነባቸው አነስተኛ የሕዝብ ብዛት ያላቸው ብሔረሰቦች የሕዝብ ተወካዮች ምክር ቤት አባል ይሆናሉ። ዝርዝሩ በሕግ ይወሰናል።',
+              '3/ ለተመጣጣኝ ውክልና ምርጫ በሀገራዊ የእጩዎች ዝርዝር ተወዳዳሪዎችን ማቅረብ የሚችለው ሀገራዊ የፖለቲካ ፓርቲ ብቻ ነው፡፡ ለዚህ አንቀጽ ዓላማ ሀገራዊ ፓርቲ ማለት፣ በአርማው፣ በስያሜው፣ በፖለቲካ መርሃ-ግብሩና ርዕዮቱ ወይም በአባላት ምልመላና በአመራር ስብጥሩ የተወሰነ ብሔረሰብ ወይም ሌላ አካባቢያዊ/ሃይማኖታዊ ማንነት ላይ ያላተኮረ፣ በሀገሪቱ ካሉት ክልሎች ቢያንስ በሁለት ሦስተኛው ቅርንጫፍ ጽሕፈት ቤትና በእያንዳንዳቸው በሕግ የተደነገገውን አነስተኛ የአባላት ቁጥር መስፈርት የሚያሟላ ፓርቲ ነው፡፡ የሀገራዊ ፓርቲዎች ብያኔ እና ማበረታቻ ዝርዝር በሕግ ይደነገጋል።',
+              '4/ በምርጫ ክልል አብላጫ ድምጽ በሚመረጡ የሕዝብ ተወካዮች ምክር ቤት አባላት ቁጥር ከ550 የማይበልጥ ሆኖ ከዚህ ውስጥ አነስተኛ የሕዝብ ብዛት ያላቸው ብሔረሰቦች ከ20 የማያንስ መቀመጫ ይኖራቸዋል። ዝርዝሩ በሕግ ይወሰናል፡፡',
+              '5/ በዚህ አንቀጽ ንዑስ አንቀጽ 4 የተደነገገው እንደተጠበቀ ሆኖ በተመጣጣኝ ውክልና የምርጫ አካሄድ የሚመረጡ የሕዝብ ተወካዮች ምክር ቤት አባላት ቁጥር ከ100 የማይበልጥ ይሆናል። ዝርዝሩ በሕግ ይወሰናል።',
+              '6/ የምክር ቤቱ አባላት የመላው ሕዝብ ተወካዮች ናቸው። ተገዢነታቸውም፤ ሀ) ለሕገ መንግሥቱ፤ ለ) ለሕዝቡ፤ እና ሐ) ለሕሊናቸው ብቻ ይሆናል፡፡',
+              '7/ ማንኛውም የምክር ቤቱ አባል በምክር ቤቱ ውስጥ በሚሰጠው ድምጽ ወይም አስተያየት ምክንያት አይከሰስም፡፡ አስተዳደራዊ እርምጃም አይወሰድበትም።',
+              '8/ ማንኛውም የምክር ቤቱ አባል ከባድ ወንጀል ሲፈጽም እጅ ከፍንጅ ካልተያዘ በስተቀር ያለ ምክር ቤቱ ፈቃድ አይያዝም፤ በወንጀልም አይከሰስም።',
+              '9/ ማንኛውም በምርጫ ክልል አብላጫ ድምጽ የተመረጠ የምክር ቤት አባል የመረጠው ሕዝብ አመኔታ ባጣበት ጊዜ በሕግ መሰረት ከምክር ቤት አባልነቱ ይወገዳል። ማንኛውም በተመጣጣኝ ውክልና የተመረጠ የምክር ቤት አባል በእጩነት ካቀረበው የፖለቲካ ፓርቲ አባልነት በፈቃዱ ሲለቅ ወይም በሕግ በተደነገገ ግልጽ ምክንያትና ሥነ ሥርዓት ከፓርቲው አባልነት ሲሰናበት ከምክር ቤት አባልነቱ ይለቃል፤ ክፍት የሆነው መቀመጫ በፓርቲው የእጩዎች ዝርዝር ቀጥሎ ባለው እጩ ይሞላል።'
+            ]
+          },
+          {
+            id: 'art-55',
+            page: 'ገጽ 9',
+            heading: 'አንቀጽ 55 — የሕዝብ ተወካዮች ምክር ቤት ሥልጣንና ተግባር',
+            paragraphs: [
+              '2/ በሕገ መንግሥቱ አንቀጽ 55 ንዑስ አንቀጽ (2)(ሀ) ላይ የተመለከተው “ድንበር” የሚለው ቃል ተሰርዞ “የአስተዳደር ወሰን” በሚል ሐረግ ተተክቷል።',
+              '3/ የሕገ መንግሥቱ አንቀጽ 55 ንዑስ አንቀጽ (7)፣ (15) እና (17) ተሰርዘው በሚከተሉት አዲስ ንዑስ አንቀጽ (7)፣ (15) እና (17) ተተክተዋል፦',
+              '7/ የፌዴራል መንግሥት፤ የሀገርና የሕዝብ መከላከያ፤ የደህንነትና የፖሊስ ኃይል አደረጃጀትን ይወስናል። በሥራ አፈጻጸም ረገድ የሚታዩ መሠረታዊ የዜጐችን ሰብዓዊ መብቶችና የሀገርን ደህንነት የሚነኩ ጉዳዮች ሲከሰቱ ያጣራል፤ አስፈላጊ እርምጃዎች እንዲወሰዱ ያደርጋል። በክልሎች ተፈፃሚ የሚሆን፣ የክልል ፖሊስ ስልጠና፣ ብዛት እና የትጥቅ ሁኔታን ጨምሮ አጠቃላይ ሀገር አቀፍ የፖሊስ ኃይል አደረጃጀት መመዘኛዎች እና ማዕቀፍ ያወጣል።',
+              '15/ ሕብረ ብሔራዊ አንድነትን የሚያጎለብት፣ የሕብረ ብሔራዊ አንድነት ኮሚሽንን ያቋቁማል፤ የኮሚሽኑ ሥልጣንና ተግባሩን በሕግ ይወስናል።',
+              '17/ ምክር ቤቱ ፕሬዚዳንቱን እና ሌሎች የፌዴራሉ መንግሥት ባለሥልጣናትን ለጥያቄ የመጥራትና የሕግ አስፈጻሚውን አካል አሠራር የመመርመር ሥልጣን አለው፡፡',
+              '4/ ከሕገ መንግሥቱ አንቀጽ 55 ንዑስ አንቀጽ (5) ቀጥሎ የሚከተለው አዲስ ንዑስ አንቀጽ (6) ተጨምሮ የዚሁ አንቀፅ ንዑስ አንቀጽ (6) እስከ (19) እንደ ቅደም ተከተላቸው ንዑስ አንቀጽ (7) እስከ (20) ሆነው ተሸጋሽገዋል።',
+              '6/ ከፌዴሬሽን ምክር ቤት ጋር መዋቅራዊ ሕጎችን በጋራ ያወጣል።',
+              '5/ በሕገ መንግሥቱ አንቀጽ 55 መጨረሻ ላይ ከተሸጋሸገው ንዑስ አንቀፅ 20 ቀጥሎ የሚከተለው አዲስ ንዑስ አንቀጽ (21) ተጨምሯል፦',
+              '21/ በጋራ የሚወጡ መዋቅራዊ ሕጎችን የተመለከተ የሕግ አወጣጥ ሥነ ሥርዓት በአዋጅ ይደነግጋል።'
+            ]
+          },
+          {
+            id: 'art-57',
+            page: 'ገጽ 9 – 10',
+            heading: 'አንቀጽ 57 ስለ ሕግ አጸዳደቅ (እና መዋቅራዊ ሕግ)',
+            paragraphs: [
+              '6/ የሕገ መንግሥቱ አንቀጽ 57 ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦',
+              'አንቀጽ 57 ስለ ሕግ አጸዳደቅ',
+              '1/ ምክር ቤቱ መክሮ የተስማማበት ሕግ፣ እንዲሁም በሁለቱ ምክር ቤቶች በጋራ የሚወጣ መዋቅራዊ ሕግ ለሀገሪቱ ፕሬዚዳንት ለፊርማ ይቀርባል፤ ፕሬዚዳንቱ በአሥራ አምስት ቀናት ውስጥ ይፈርማል። ፕሬዚዳንቱ በአሥራ አምስት ቀናት ውስጥ ካልፈረመ ሕጉ በሥራ ላይ ይውላል።',
+              '2/ የዚህ አንቀጽ ንዑስ አንቀጽ 1 እንደተጠበቀ ሆኖ፣ ፕሬዚዳንቱ አስፈላጊ ሆኖ ሲያገኘው፣ በንዑስ አንቀጽ 1 በተመለከተው የአሥራ አምስት ቀናት ጊዜ ውስጥ ከመዋቅራዊ ሕግ ውጪ የሆነ ረቂቅ ሕግ ሕገ መንግሥታዊነት እንዲጣራለት የሕገ መንግሥት ትርጉም ጭብጥ በመለየት ጉዳዩን ለሕገ መንግሥት ፍርድ ቤት ሊመራ ይችላል።',
+              '3/ የሕገ መንግሥት ፍርድ ቤቱ ከቀረበለት ጥያቄ አኳያ ሕጉ ከሕገ መንግሥቱ ጋር የተጣጣመ መሆኑን ካረጋገጠ፣ ፕሬዚዳንቱ የሕገ መንግሥት ፍርድ ቤቱ አስተያየት በታወቀ በአሥራ አምስት ቀናት ውስጥ ሕጉን ይፈርማል። ፕሬዚዳንቱ በአሥራ አምስት ቀናት ውስጥ ካልፈረመ ሕጉ በሥራ ላይ ይውላል።',
+              '4/ የሕገ መንግሥት ፍርድ ቤቱ ሕጉ ወይም የሕጉ የተወሰነ ክፍል ከሕገ መንግሥቱ ጋር የሚቃረን መሆኑን ከወሰነ፣ ረቂቅ ሕጉ ውሳኔውን መሠረት በማድረግ በድጋሚ እንዲታይ ወደ ምክር ቤቱ ይመለሳል። ጉዳዩ በሕገ መንግሥት ፍርድ ቤቱ እየታየ ባለበት ጊዜ በዚህ አንቀጽ ንዑስ አንቀጽ 1 የተመለከተው የአሥራ አምስት ቀናት ጊዜ አይቆጠርም።',
+              '5/ መዋቅራዊ ሕግ ማለት በሕገ መንግሥቱ በመዋቅራዊ ሕግ እንደሚደነገጉ በተገለፁ ጉዳዮች ላይ የሚወጣ፣ ወይም ከርዕሰ ጉዳዩ ክብደት እና ሕገ መንግሥታዊ ፋይዳ አንፃር በመዋቅራዊ ሕግ መደንገግ እንዳለበት በፌዴሬሽን ምክር ቤት በተወሰነበት ጉዳይ ላይ በሁለቱ ምክር ቤቶች በጋራ የሚወጣ፣ በህጎች ተዋረድ ከመደበኛ አዋጅ ከፍ ያለ ደረጃ ያለው ልዩ አዋጅ ማለት ነው፡፡'
+            ]
+          },
+          {
+            id: 'art-58-60',
+            page: 'ገጽ 10 – 11',
+            heading: 'አንቀጽ 58 (የምክር ቤቱ የሥራ ጊዜ) እና አንቀጽ 60 (ምክር ቤቱን ስለመበተን እና ጣምራ መንግሥት)',
+            paragraphs: [
+              '7/ የሕገ መንግሥቱ አንቀጽ 58 ንዑስ አንቀጽ (2) እንደሚከተለው ተሻሽሏል ፦',
+              '“የምክር ቤቱ የሥራ ጊዜ ከመስከረም ወር የመጨረሻ ሳምንት ሰኞ እስከ ሰኔ ሠላሣ ነው፤ በመካከሉም ምክር ቤቱ በሚወስነው ጊዜ የአንድ ወር ዕረፍት ይኖረዋል፣ የሥራ ዘመኑ በሚያበቃበት የበጀት ዓመት የሥራ ጊዜው ሚያዝያ ወር የመጀመሪያው የሥራ ቀን ላይ ይጠናቀቃል።”',
+              '8/ የሕገ መንግሥቱ አንቀፅ 58 ንዑስ አንቀፅ (3) ድንጋጌ ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፡፡',
+              '3/ የሕዝብ ተወካዮች ምክር ቤት የሚመረጠው ለስድስት ዓመታት ነው፤ የሥራ ዘመኑ በሚያበቃበት የበጀት አመት እስከ የካቲት ሰላሳ ባለው ጊዜ ውስጥ አዲስ ምርጫ ተካሂዶ ይጠናቀቃል። ሆኖም ምክር ቤቱ በአንቀጽ 60 መሠረት ተበትኖ በሚካሄድ ምርጫ የሚመሠረተው ምክር ቤት የሥራ ዘመን፣ ከተመረጠበት ቀን ጀምሮ ስድስት ዓመት ከመሙላቱ በፊት ባለው የመጨረሻው ሚያዝያ ወር የመጀመሪያ የሥራ ቀን ላይ ይጠናቀቃል።',
+              '9/ ከሕገ መንግሥቱ አንቀጽ 58 ንዑስ አንቀጽ (3) ቀጥሎ የሚከተለው አዲስ ንዑስ አንቀጽ (4) ተጨምሮ የዚሁ አንቀፅ ንዑስ አንቀጽ (4) እና (5) እንደ ቅደም ተከተላቸው ንዑስ አንቀጽ (5) እና (6) ሆነው ተሸጋሽገዋል።፦',
+              '4/ በመደበኛ ምርጫ የሚመሰረት አዲስ ምክር ቤት፣ በተመረጠበት የበጀት አመት ሚያዝያ ወር የመጀመሪያው የሥራ ቀን ላይ የሚጀምር የሶስት ወር የሥራ ዘመን ይኖረዋል። ይህ የሥራ ዘመን፣ ሌሎች አስፈላጊ ተግባራትን ጨምሮ ምክር ቤቱ የመንግሥት ምስረታ እና የቀጣዩን አመት በጀት የማጽደቅ ሥራ የሚሰራበት ይሆናል።',
+              '10/ የሕገ መንግሥቱ አንቀጽ 60 ንዑስ አንቀጽ (1) እና (2) እንደሚከተለው ተሻሽለዋል፦',
+              '1/ ፕሬዚዳንቱ የምክር ቤቱ የሥልጣን ዘመን ከማለቁ በፊት አዲስ ምርጫ ለማካሄድ በምክር ቤቱ ፈቃድ ምክር ቤቱ እንዲበተን ለማድረግ ይችላል።',
+              '2/ በጣምራ የመንግሥት ሥልጣን የያዙ የፖለቲካ ድርጅቶች ጣምራነታቸው ፈርሶ በምክር ቤቱ የነበራቸውን አብላጫነት ያጡ እንደሆነ የሚኒስትሮች ምክር ቤት ተበትኖ በሕዝብ ተወካዮች ምክር ቤት ባሉ የፖለቲካ ድርጅቶች ሌላ ጣምራ መንግሥት በአንድ ሳምንት ጊዜ ውስጥ ለመመስረት እንዲቻል የምክር ቤቱ አፈጉባኤ የፖለቲካ ድርጅቶችን ይጋብዛል። የፖለቲካ ድርጅቶቹ አዲስ መንግሥት ለመፍጠር ወይም የነበረውን ጣምራነት ለመቀጠል ካልቻሉ ምክር ቤቱ ተበትኖ አዲስ ምርጫ ይደረጋል።'
+            ]
+          },
+          {
+            id: 'art-62',
+            page: 'ገጽ 11 – 12',
+            heading: 'አንቀጽ 61፣ አንቀጽ 62 (የፌዴሬሽኑ ምክር ቤት ሥልጣንና ተግባር)፣ አንቀጽ 64 እና አንቀጽ 67',
+            paragraphs: [
+              '11/ የሕገ መንግሥቱ አንቀጽ 61 ንዑስ አንቀጽ (1) እና (2) እንደሚከተለው ተሻሽለዋል፦',
+              '1/ የፌዴሬሽን ምክር ቤት በፌዴራሉ መንግሥት አባል ክልሎች የሚገኙት ብሔረሰቦች የሚልኩዋቸው አባላት የሚወከሉበት ምክር ቤት ነው፡፡',
+              '2/ እያንዳንዱ ብሔረሰብ ቢያንስ አንድ ተወካይ ይኖረዋል፤ በተጨማሪም የብሔረሰቡ አንድ ሚሊዮን ሕዝብ አንድ ተጨማሪ ወኪል ይኖረዋል።',
+              '12/ የሕገ መንግሥቱ አንቀፅ 62 ንዑስ አንቀጾች (1)፣ (2)፣ (3) እና (5) ተሰርዘው በሚከተሉት አዲስ ንዑስ አንቀጽ 62 (1)፣ (2)፣ (3) እና (4) ተተክቷል። እንዲሁም በሕገ መንግሥቱ አንቀጽ 62 ንዑስ አንቀፅ (4) የነበረው ወደ ንዑስ አንቀጽ (5)፣ ቀሪዎቹ ንዑስ አንቀፆች እንደየቅደም ተከተላቸው ከንዑስ አንቀጽ (6) እስከ (11) ተሸጋሽገዋል።',
+              'አንቀጽ 62 የፌዴሬሽኑ ምክር ቤት ሥልጣንና ተግባር',
+              '1/ በሕገ መንግሥት ፍርድ ቤት የተሰጠ ውሳኔ የሀገር ደህንነትን፣ የሕዝብን የሞራል እሴት ወይም የብሔረሰቦችን መሠረታዊ መብቶች አደጋ ላይ የሚጥል ውጤት ያስከትላል ብሎ ሲያምን፣ ውሳኔው በተሰጠ በሠላሣ ቀናት ጊዜ ውስጥ፣ በራሱ ተነሳሽነት በሁለት ሦስተኛ ድምፅ የፍርድ ቤቱን ውሳኔ በከፊል ወይም በሙሉ ውድቅ ሊያደርግ ይችላል።',
+              '2/ ከርዕሰ ጉዳዩ ክብደት እና ሕገ መንግሥታዊ ፋይዳ አንፃር በመዋቅራዊ ሕግ መሸፈን ያለባቸውን ጉዳዮች በሁለት ሶስተኛ ድምጽ ይወስናል።',
+              '3/ ከሕዝብ ተወካዮች ምክር ቤት ጋር በጋራ መዋቅራዊ ሕጎችን ያወጣል።',
+              '4/ የብሔረሰቦች መብትን በተመለከተ በሚነሱ ጥያቄዎች ላይ በሕገ መንግሥቱ መሰረት ይወስናል።',
+              '5/ በሕገ መንግሥቱ የተደነገገው በእኩልነት እና በመፈቃቀድ ላይ የተመሰረተ ሕብረ ብሔራዊ አንድነት ሥር እንዲሰድና እንዲዳብር ያደርጋል።',
+              '6/ በክልሎች መካከል ለሚነሱ አለመግባባቶች መፍትሄ ይፈልጋል።',
+              '7/ የክልሎችና የፌዴራሉ መንግሥት የጋራ ተብለው የተመደቡ ገቢዎች በሁለቱ መካከል የሚከፋፈሉበትን፤ እንዲሁም የፌዴራሉ መንግሥት ለክልሎች ድጐማ የሚሰጥበትን ቀመር ይወስናል።',
+              '8/ በሕዝብ ተወካዮች ምክር ቤት ሕግ ሊወጣላቸው የሚገቡ የፍትሐብሔር ጉዳዮችን ይለያል።',
+              '9/ ማንኛውም ክልል ይህን ሕገ መንግሥት በመጣስ ሕገ መንግሥታዊ ሥርዓቱን አደጋ ላይ የጣለ እንደሆነ የፌዴራሉ መንግሥት ጣልቃ እንዲገባ ያዛል።',
+              '10/ የምክር ቤቱን የተለያዩ ቋሚና ጊዜያዊ ኮሚቴዎች ያቋቁማል።',
+              '11/ ምክር ቤቱ የራሱን አፈጉባኤና ምክትል አፈጉባኤ ይመርጣል፤ የራሱን የሥራ አፈጻጸምና የውስጥ አስተዳደር ደንብ ያወጣል።',
+              '13/ የሕገ መንግሥቱ አንቀጽ 64 ንዑስ አንቀጽ (1) እንደሚከተለው ተሻሽሏል፦',
+              '1/ የፌዴሬሽኑ ምክር ቤት ምልዓተ ጉባኤ የሚኖረው ከአባላቱ ሁለት ሦስተኛው የተገኙ እንደሆነ ነው። በዚህ ሕገ መንግሥት በግልጽ በተለይ ካልተደነገገ በስተቀር ማናቸውም ውሳኔ የሚያልፈው ስብሰባ ላይ ከተገኙት የምክር ቤቱ አባላት ከግማሽ በላይ ድምጽ ሲደገፍ ብቻ ነው፡፡',
+              '14/ የሕገ መንግሥቱ አንቀጽ 67 ንዑስ አንቀጽ (2) እንደሚከተለው ተሻሽሏል፦',
+              '2/ የፌዴሬሽኑ ምክር ቤት የሥራ ዘመን ስድስት ዓመት ይሆናል።'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'sec-ch7-8',
+        badge: 'ገጽ 12 – 15 • አንቀጽ 9–10',
+        title: 'ምዕራፍ ሰባት መሰረዝ እና ምዕራፍ ስምንት (ስለ ፕሬዚዳንቱ እና አስፈጻሚው አካል)',
+        subtitle: 'አንቀጽ 69፣ 70፣ 71፣ 72፣ 73–74 መሰረዝ፣ 75፣ 76 እና 77',
+        blocks: [
+          {
+            id: 'art-ch7-del',
+            page: 'ገጽ 12',
+            heading: '9. በሕገ መንግሥቱ ምዕራፍ ሰባት ላይ የተደረገ ማሻሻያ',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ ሰባት ከአንቀጽ 69 እስከ አንቀጽ 71 ያሉት ድንጋጌዎች በሙሉ ተሰርዘዋል።'
+            ]
+          },
+          {
+            id: 'art-69',
+            page: 'ገጽ 12 – 14',
+            heading: '10. በሕገ መንግሥቱ ምዕራፍ ስምንት ሥር የተደረጉ ማሻሻያዎች — አንቀጽ 69፣ 70 እና 71',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ ስምንት እንደሚከተለው ተሻሽሏል፦',
+              '1/ ከሕገ መንግሥቱ ምዕራፍ ስምንት ርዕስ ቀጥሎ የሚከተሉት አዲስ አንቀጽ 69፣ 70 እና 71 ተጨምረዋል፦',
+              'አንቀጽ 69 ስለ ፕሬዚዳንቱ',
+              'ፕሬዚዳንቱ የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ርዕሰ ብሔር፣ የሀገሪቱ መራሄ መንግሥት፣ የሚኒስትሮች ምክር ቤት ሰብሳቢና የጦር ኃይሎች ጠቅላይ አዛዥ ነው፡፡',
+              'አንቀጽ 70 የፕሬዚዳንቱ አሰያየም',
+              '1/ ፕሬዚዳንቱ ከሕዝብ ተወካዮች ምክር ቤት አባላት መካከል ይመረጣል።',
+              '2/ በሕዝብ ተወካዮች ምክር ቤት አብላጫ መቀመጫ ያገኘው የፖለቲካ ድርጅት ወይም ያገኙት የፖለቲካ ድርጅቶች የመንግሥት ሥልጣን ይረከባል/ይረከባሉ።',
+              '3/ በዚህ ሕገ መንግሥት መሠረት በሌላ አኳኋን ካልተወሰነ በስተቀር የፕሬዚዳንቱ የሥራ ዘመን የሕዝብ ተወካዮች ምክር ቤት የሥራ ዘመን ነው፡፡ ማንኛውም ሰው በተከታታይም ሆነ በተለያየ ጊዜ ከሁለት የሥራ ዘመን በላይ በፕሬዚዳንትነት ሊመረጥ አይችልም። ምክር ቤቱ በመበተኑ፣ በምክር ቤቱ የእምነት ማጣት ውሳኔ ፕሬዚዳንቱ ከኃላፊነት በመነሳቱ ወይም በገዛ ፈቃዱ ኃላፊነቱን በመልቀቁ ምክንያት የሥራ ዘመኑን ያላጠናቀቀ ፕሬዚዳንት ያገለገለበት ጊዜ ከሦስት ዓመት በላይ ከሆነ ለዚህ ንዑስ አንቀጽ ዓላማ እንደ አንድ የሥራ ዘመን ይቆጠራል።',
+              '4/ የሪፐብሊኩ ፕሬዚዳንት ምርጫ በዚህ አንቀጽ ንዑስ አንቀጽ 1 መሠረት ከተመረጠ በኋላ ሥራውን ከመጀመሩ በፊት የምክር ቤቶቹ የጋራ ስብሰባ ፊት ለሕገ መንግሥቱና ለኢትዮጵያ ሕዝብ ያለውን ታማኝነት በሚቀጥሉት ቃላት ይገልጻል።',
+              '“በዛሬው ዕለት የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ፕሬዚዳንት በመሆን ሥራዬን ስጀምር የተጣለብኝን ከፍተኛ ኃላፊነት በታማኝነት ለመፈጸም ቃል እገባለሁ።”',
+              'አንቀጽ 71 የፕሬዚዳንቱ ሥልጣንና ተግባር',
+              '1/ የሕዝብ ተወካዮች ምክር ቤትና የፌዴሬሽኑን ምክር ቤት ዓመታዊ የጋራ ስብሰባ ይከፍታል።',
+              '2/ በዚህ ሕገ መንግሥት መሰረት የሕዝብ ተወካዮች ምክር ቤት ያጸደቃቸውን ሕጎችና ዓለም አቀፍ ስምምነቶች እንዲሁም ሁለቱ ምክር ቤቶች በጋራ ያወጧቸውን መዋቅራዊ ሕጎች በነጋሪት ጋዜጣ ያውጃል።',
+              '3/ ሀገሪቷን በውጭ ሀገሮች የሚወክሉትን አምባሳደሮችና ሌሎች መልክተኞች ይሾማል።',
+              '4/ የውጭ ሀገር አምባሳደሮችንና የልዩ መልዕክተኞችን የሹመት ደብዳቤ ይቀበላል።',
+              '5/ በሕግ መሰረት ኒሻኖችና ሽልማቶችን ይሰጣል።',
+              '6/ በሕግ በተወሰነው መሰረት ከፍተኛ የውትድርና ማዕረጐችን ይሰጣል።',
+              '7/ በሕግ መሰረት በወንጀል ጉዳዮች ይቅርታ ያደርጋል፤ ቅጣት በማቅለል፣ የቅጣት አፈጻጸምን በማስተላለፍ ወይም በመሰረዝ የርህራሄ እርምጃዎች እንዲወሰዱ ያደርጋል።',
+              '8/ የሚኒስትሮች ምክር ቤት አባሎችን ከሁለቱ ምክር ቤቶች አባላት ወይም ለሥራው ብቃት ካላቸው ሌሎች ግለሰቦች መካከል ለሕዝብ ተወካዮች ምክር ቤት በእጩነት አቅርቦ ሹመታቸውን ያጸድቃል።',
+              '9/ የሕዝብ ተወካዮች ምክር ቤት ያወጣቸው ሕጎች፣ ፖሊሲዎች፣ መመሪያዎችና ውሳኔዎች ተግባራዊ መሆናቸውን ይከታተላል፣ ያረጋግጣል።',
+              '10/ የሚኒስትሮች ምክር ቤትን ይመራል፣ ያስተባብራል፣ ይወክላል።',
+              '11/ የሚኒስትሮች ምክር ቤት ያወጣቸውን ፖሊሲዎች፣ ደንቦች መመሪያዎችና ውሳኔዎች ተፈጻሚነት ይከታተላል።',
+              '12/ የሀገሪቱን የውጭ ፖሊሲ በበላይነት ያስፈጽማል።',
+              '13/ የሕገ መንግሥት ፍርድ ቤት ርዕሰ ፍትሕ እና ምክትል ርዕሰ ፍትሕ፣ የፌዴራል ጠቅላይ ፍርድ ቤት ፕሬዚዳንትና ምክትል ፕሬዚዳንትን እና ዋና ኦዲተርን መርጦ በሕዝብ ተወካዮች ምክር ቤት ሹመታቸውን ያጸድቃል።',
+              '14/ የመስተዳድሩን ሥራ አፈጻጸምና ብቃት ይቆጣጠራል አስፈላጊ የሆኑ የእርምት እርምጃዎችን ይወስዳል።',
+              '15/ በዚህ አንቀጽ ንዑስ አንቀጽ 8 እና 13 ከተዘረዘሩት ውጭ የሆኑ ከፍተኛ የመንግሥት የሲቪል ሹመቶችን ይሰጣል።',
+              '16/ ስለ ሀገሪቱ ሁኔታ፣ በመንግሥት ስለተከናወኑ ተግባራትና ስለወደፊት እቅዶች ለሕዝብ ተወካዮች ምክር ቤት በየወቅቱ ሪፖርት ያቀርባል፡፡',
+              '17/ በዚህ ሕገ መንግሥትና በሌሎች ሕጎች የተሰጡትን ሌሎች ተግባሮች ያከናውናል።',
+              '18/ ሕገ መንግሥቱን ያከብራል፤ ያስከብራል።'
+            ]
+          },
+          {
+            id: 'art-75',
+            page: 'ገጽ 14 – 15',
+            heading: 'አንቀጽ 72 (ስለ አስፈጻሚነት ሥልጣን)፣ አንቀጽ 73–74 መሰረዝ፣ አንቀጽ 75 (ምክትል ፕሬዚዳንት)፣ አንቀጽ 76 እና 77',
+            paragraphs: [
+              '2/ የሕገ መንግሥቱ አንቀጽ 72 ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተሻሽሏል፦',
+              'አንቀጽ 72 ስለ አስፈጻሚነት ሥልጣን',
+              '1/ የኢትዮጵያ ፌዴራል መንግሥት ከፍተኛ የአስፈጻሚነት ሥልጣን የተሰጠው ለፕሬዚዳንቱና ለሚኒስትሮች ምክር ቤት ነው፡።',
+              '2/ ፕሬዚዳንቱና የሚኒስትሮች ምክር ቤት ለሕዝብ ተወካዮች ምክር ቤት ተጠሪዎች ናቸው፡፡ የሚኒስትሮች ምክር ቤት አባላት በመንግሥት ተግባራቸው በጋራ ለሚሰጡት ውሳኔ የጋራ ኃላፊነት አለባቸው።',
+              '3/ የፕሬዚዳንቱና የሚኒስትሮች ምክር ቤት የአስፈጻሚነት ሥልጣን በሕዝብ ተወካዮች ምክር ቤት እምነትና ይሁንታ ላይ የተመሠረተ ነው።',
+              '3/ የሕገ መንግሥቱ አንቀጽ 73 እና 74 ተሰርዘዋል፡፡',
+              '4/ የሕገ መንግሥቱ አንቀጽ 75 ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፡-',
+              'አንቀጽ 75 ስለ ምክትል ፕሬዚዳንት',
+              '1/ ምክትል ፕሬዚዳንቱ፣ ሀ) በፕሬዚዳንቱ ተለይተው የሚሰጡትን ተግባሮች ያከናውናል፤ ለ) ፕሬዚዳንቱ በጊዜያዊነት በሥራ ገበታው ላይ በማይኖርበት ጊዜ በውክልና እንዲሁም የፕሬዚዳንቱ ቦታ ክፍት ሲሆን አዲስ ፕሬዚዳንት እስኪመረጥ ድረስ በተጠባባቂነት ይሠራል።',
+              '2/ ምክትል ፕሬዚዳንቱ ተጠሪነቱ ለፕሬዚዳንቱ ይሆናል።',
+              '5/ የሕገ መንግሥቱ አንቀጽ 76 ንዑስ አንቀጽ (1) እና (2) እንደሚከተለው ተሻሽለዋል፦',
+              '1/ የሚኒስትሮች ምክር ቤት፤ ፕሬዚዳንቱ፣ ምክትል ፕሬዚዳንቱ፣ ሚኒስትሮችና በሕግ በሚወሰን መሰረት ሌሎች አባሎች የሚገኙበት ምክር ቤት ነው፡፡',
+              '2/ የሚኒስትሮች ምክር ቤት ተጠሪነቱ ለፕሬዚዳንቱ ነው፡፡',
+              '6/ የሕገ መንግሥቱ አንቀጽ 77 ንዑስ አንቀጽ (12) እንደሚከተለው ተሻሽሏል፦',
+              '12/ የሕዝብ ተወካዮች ምክር ቤትና ፕሬዚዳንቱ የሚሰጡትን ሌሎች ተግባሮች ያከናውናል።'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'sec-ch9',
+        badge: 'ገጽ 15 – 18 • አንቀጽ 11',
+        title: 'ምዕራፍ ዘጠኝ (የዳኝነት አካል እና የፌዴራል ሕገ መንግሥት ፍርድ ቤት)',
+        subtitle: 'አንቀጽ 78፣ 79፣ 80፣ 81፣ 82፣ 83 እና 84',
+        blocks: [
+          {
+            id: 'art-78',
+            page: 'ገጽ 15 – 16',
+            heading: '11. በሕገ መንግሥቱ ምዕራፍ ዘጠኝ ሥር የተደረጉ ማሻሻያዎች — አንቀጽ 78 እና አንቀጽ 79',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ ዘጠኝ እንደሚከተለው ተሻሽሏል፦',
+              '1/ የሕገ መንግሥቱ አንቀጽ 78 ንዑስ አንቀጽ (2) ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦',
+              '2/ የፌደራል ሕገ መንግሥት ፍርድ ቤት የሀገሪቱ ከፍተኛው የበላይ የዳኝነት አካል ይሆናል። የፌዴራሉ ጠቅላይ ፍርድ ቤት ከሕገ መንግሥት ትርጉም ውጪ ባሉ ጉዳዮች የፌዴራሉ መንግሥት ከፍተኛ የዳኝነት አካል ይሆናል።',
+              '2/ ከሕገ መንግሥቱ አንቀጽ 78 ንዑስ አንቀጽ (2) ቀጥሎ የሚከተለው አዲስ ንዑስ አንቀጽ (3) ተጨምሮ የዚሁ አንቀጽ ንዑስ አንቀጽ (3)፣ (4) እና (5) እንደ ቅደም ተከተላቸው ንዑስ አንቀጽ (4)፣ (5) እና (6) ሆነው ተሸጋሽገዋል፦',
+              '3/ የሕዝብ ተወካዮች ምክር ቤት አስፈላጊ ሆኖ ሲያገኘው የፌዴራሉ ከፍተኛ ፍርድ ቤትም ሆነ የመጀመሪያ ደረጃ ፍርድ ቤት በሀገሪቱ በሙሉ ወይም በከፊል እንዲደራጅ በሁለት ሦስተኛ ድምጽ ሊወስን ይችላል። ጉዳዩ በዚህ አኳኋን ካልተወሰነ የፌዴራል ከፍተኛ ፍርድ ቤቶች ስልጣን ለክልል ጠቅላይ ፍርድ ቤት፣ የፌዴራል የመጀመሪያ ደረጃ ፍርድ ቤቶች ሥልጣን ለክልል ከፍተኛ ፍርድ ቤቶች በውክልና ተሰጥቷል።',
+              '3/ በሕገ መንግሥቱ አንቀጽ 78 መጨረሻ ላይ ከተሸጋሸገው ንዑስ አንቀጽ (6) ቀጥሎ የሚከተለው አዲስ ንዑስ አንቀጽ (7) ተጨምሯል፦',
+              '7/ የዳኝነት አካልን ነፃነት እና ተዓማኒነት ለማረጋገጥ አስፈላጊ መሆኑ ሲታመንበት ከመደበኛው የዳኞች ዲሲፕሊን ሥርዓት በተለየ አካሄድ የዳኝነት አካልን የማጥራት ሥራ ለተወሰነ ጊዜ ብቻ እንዲከናወን የውሳኔ ሃሳብ በሕገ መንግሥት ፍርድ ቤት ፕሬዚዳንት አማካኝነት ለሕዝብ ተወካዮች ምክር ቤት ሊቀርብ ይችላል። የውሳኔ ሃሳቡ ፀድቆ ተግባራዊ የሚሆነው በምክር ቤቱ አባላት በሁለት ሶስተኛ ድምጽ ሲፀድቅ ብቻ ነው፡፡ የማጥራት ሥራው የሚከናወነው በሕግ በግልጽ በተደነገጉ መመዘኛዎች፣ የመሰማት መብትን በሚያረጋግጥ ሥነ ሥርዓት ይሆናል። ዝርዝሩ በሕግ ይደነገጋል።',
+              '4/ የሕገ መንግሥቱ አንቀጽ 79 ንዑስ አንቀጽ (4) እንደሚከተለው ተሻሽሎ አዲስ ንዑስ አንቀጽ (5) እና (6) ተጨምረዋል። እንዲሁም በሕገ መንግሥቱ አንቀጽ 79 ንዑስ አንቀጽ (5) እና (6) የነበሩት ተሻሽለው እንደየቅደም ተከተላቸው ወደ ንዑስ አንቀጽ (7) እና (8)፣ ንዑስ አንቀጽ (7) የነበረው ደግሞ ወደ ንዑስ አንቀጽ (9) ተሸጋሽገዋል፦',
+              '4/ ማንኛውም ዳኛ ከዚህ በታች በተመለከቱት ሁኔታዎች ወይም በሕዝብ ተወካዮች ምክር ቤት ውሳኔ መሰረት በሚደረግ የማጥራት ሂደት ካልሆነ በስተቀር በሕግ ከተወሰነው የጡረታ ዕድሜ ከመድረሱ በፊት ከፈቃዱ ውጭ ከዳኝነት ሥራው አይነሳም፤ ሀ) የዳኞች አስተዳደር ጉባኤ በዳኞች የዲሲፕሊን ሕግ መሠረት ጥፋት ፈጽሟል ወይም ጉልህ የሆነ የሥራ ችሎታና ቅልጥፍና አንሶታል ብሎ ሲወስን፣ ወይም ለ) በሕመም ምክንያት ተግባሩን በተገቢው ሁኔታ ማከናወን አይችልም ብሎ ሲወስን፣ እና ሐ) የጉባኤው ውሳኔ በሕዝብ ተወካዮች ምክር ቤት ወይም በክልል ምክር ቤቶች ከግማሽ በላይ ድምጽ ሲጸድቅ፡፡',
+              '5/ የፌዴራል ጠቅላይ ፍርድ ቤት፣ የፌዴራል ከፍተኛ ፍርድ ቤት እና የፌዴራል የመጀመሪያ ደረጃ ፍርድ ቤት ፕሬዚዳንቶች ወይም ምክትል ፕሬዚዳንቶች፣ በዲሲፕሊን ጥሰት፣ በሥራ ችሎታ ወይም ቅልጥፍና ማነስ፣ በሕመም ወይም በሌላ አሳማኝ ምክንያት ኃላፊነታቸውን በአግባቡ መወጣት እንደማይችሉ የፍትሕ ጉዳዮችን የሚመለከተው የሕዝብ ተወካዮች ምክር ቤት ቋሚ ኮሚቴ ሲያረጋግጥ፣ እና ቋሚ ኮሚቴው ያቀረበው የኃላፊነት ማንሳት ምክረ ሐሳብ በሕዝብ ተወካዮች ምክር ቤት በአብላጫ ድምፅ ሲፀድቅ፣ ከኃላፊነታቸው ይነሳሉ፡፡',
+              '6/ ርዕሰ ፍትሕን እና ምክትል ርዕሰ ፍትሕን ጨምሮ የሕገ መንግሥት ፍርድ ቤት ዳኞች፣ የሥራ ዘመናቸው ሳያበቃ፣ በዲሲፕሊን ጥሰት፣ በሥራ ችሎታ ወይም ቅልጥፍና ማነስ፣ በሕመም ወይም በሌላ አሳማኝ ምክንያት ኃላፊነታቸውን በአግባቡ መወጣት እንደማይችሉ በፌዴሬሽን ምክር ቤት በሁለት ሦስተኛ ድምፅ ውሳኔ ሲረጋገጥ፣ ከኃላፊነታቸው ይነሳሉ። ዝርዝሩ በሕግ ይወሰናል።',
+              '7/ የማንኛውም ዳኛ የጡረታ መውጫ ጊዜ አይራዘምም፡፡ ሆኖም የሕገ መንግሥት ፍርድ ቤት ዳኞች በዚህ ማሻሻያ በተተካው አዲስ አንቀጽ 82 ንዑስ አንቀጽ (4) መሠረት የተወሰነላቸው የሥራ ዘመን እንደተጠበቀ ይቆያል።',
+              '8/ የፌዴራል ሕገ መንግሥት ፍርድ ቤት የፌዴራሉን መንግሥት የዳኝነት አካል የሚያስተዳድርበትን በጀት ለሕዝብ ተወካዮች ምክር ቤት አቅርቦ ያስወስናል፣ ሲፈቀድም በጀቱን ያስተዳድራል።',
+              '9/ የክልል የዳኝነት አካሎች በጀት በየክልሉ ምክር ቤቶች ይመደባል። የሕዝብ ተወካዮች ምክር ቤት የፌዴራሉን የከፍተኛና የመጀመሪያ ደረጃ ፍርድ ቤቶች የዳኝነት ሥልጣን ደርበው ለሚሠሩት የክልል ጠቅላይ ፍርድ ቤቶችና የክልል ከፍተኛ ፍርድ ቤቶች የበጀት ማካካሻ ይሰጣል።'
+            ]
+          },
+          {
+            id: 'art-82',
+            page: 'ገጽ 16 – 18',
+            heading: 'አንቀጽ 80፣ 81 እና አንቀጽ 82 – 84 (የፌዴራል ሕገ መንግሥት ፍርድ ቤት)',
+            paragraphs: [
+              '5/ የሕገ መንግሥቱ አንቀጽ 80 ንዑስ አንቀጽ (1) እና (2) እንደሚከተለው ተሻሽለዋል፦',
+              '1/ የፌዴራል ጠቅላይ ፍርድ ቤት ከሕገ መንግሥት ትርጉም ውጪ ባሉ የፌዴራል ጉዳዮች ላይ የበላይና የመጨረሻ የዳኝነት ሥልጣን ይኖረዋል።',
+              '2/ በክልሉ ሕገ መንግሥት በሌላ አግባብ ካልተወሰነ በስተቀር የክልል ጠቅላይ ፍርድ ቤት በክልሉ ጉዳይ ላይ የበላይና የመጨረሻ የዳኝነት ሥልጣን ይኖረዋል። በተጨማሪ የፌዴራል የከፍተኛ ፍርድ ቤት የዳኝነት ሥልጣን ይኖረዋል።',
+              '6/ የሕገ መንግሥቱ አንቀጽ 80 ንዑስ አንቀጽ (3) እንደሚከተለው ተሻሽሏል፦',
+              'ሀ) የፌዴራሉ ጠቅላይ ፍርድ ቤት መሰረታዊ የሆነ የሕግ ስሕተት ያለበትን ከሕገ መንግሥት ፍርድ ቤት ውጪ ባለ የዳኝነት አካላት የተሰጠ ማናቸውንም የመጨረሻ ውሳኔ ለማረም በሰበር ችሎት የማየት ሥልጣን ይኖረዋል። ዝርዝሩ በሕግ ይወሰናል።',
+              '7/ የሕገ መንግሥቱ አንቀጽ 81 ንዑስ አንቀጽ (1) እና (2) እንደሚከተለው ተሻሽለዋል፦',
+              '1/ የፌዴራል ጠቅላይ ፍርድ ቤት ፕሬዚዳንትና ምክትል ፕሬዚዳንት በሪፐብሊኩ ፕሬዚዳንት አቅራቢነት በሕዝብ ተወካዮች ምክር ቤት ይሾማሉ።',
+              '2/ ሌሎች የፌዴራል ጠቅላይ ፍርድ ቤት ዳኞችን በተመለከተ በፌዴራል የዳኞች አስተዳደር ጉባኤ የቀረቡለትን እጩዎች የሪፐብሊኩ ፕሬዚዳንት ለሕዝብ ተወካዮች ምክር ቤት አቅርቦ ያሾማል።',
+              '8/ የሕገ መንግሥቱ አንቀጽ 82፣ 83 እና 84 ተሰርዘው እንደየቅደም ተከተላቸው በሚከተሉት አንቀጾች ተተክተዋል፦',
+              'አንቀጽ 82 የሕገ መንግሥት ፍርድ ቤት መቋቋምና አወቃቀር',
+              '1/ የፌዴራል ሕገ መንግሥት ፍርድ ቤት በዚህ ሕገ መንግሥት ተቋቁሟል።',
+              '2/ የሕገ መንግሥት ፍርድ ቤት የፍርድ ቤቱን ፕሬዚዳንት እና ምክትል ፕሬዚዳንት ሆነው የሚያገለግሉ ርዕሰ ፍትህ እና ምክትል ርዕሰ ፍትህን ጨምሮ ዘጠኝ ዳኞች ይኖሩታል።',
+              '3/ ርዕሰ ፍትህ፣ ምክትል ርዕሰ ፍትህ እና ሌሎች የሕገ መንግሥት ፍርድ ቤት ዳኞች በሪፐብሊኩ ፕሬዚዳንት አቅራቢነት በሕዝብ ተወካዮች ምክር ቤት ይሾማሉ።',
+              '4/ የሕገ መንግሥት ፍርድ ቤት ዳኞች የሥራ ዘመን የማይታደስ አስር አመት ይሆናል።',
+              '5/ የዚህ አንቀጽ ንዑስ አንቀጽ 4 ድንጋጌ ቢኖርም፣ በመጀመሪያው ዙር ከሚሾሙት የሕገ መንግሥት ፍርድ ቤት ዳኞች መካከል የአራቱ የሥራ ዘመን የማይታደስ ሰባት ዓመት ይሆናል፤ እነዚህ አራት ዳኞች በሪፐብሊኩ ፕሬዚዳንት ተለይተው ሹመታቸው ለምክር ቤቱ በሚቀርብበት ጊዜ ይገለጻሉ፡፡',
+              '6/ የሕገ መንግሥት ፍርድ ቤት አወቃቀርን የተመለከተ ዝርዝር ጉዳይ በሕግ ይደነገጋል።',
+              'አንቀጽ 83 ሕገ መንግሥቱን ስለመተርጐም',
+              '1/ የሕገ መንግሥታዊ ክርክር ጉዳይ ሲነሳ በሕገ መንግሥት ፍርድ ቤት ውሳኔ ያገኛል።',
+              '2/ በዚህ አንቀጽ ንዑስ አንቀጽ 1 የተሰጠ ውሳኔ ተግባራዊ የሚሆነው፣ የፌዴሬሽን ምክር ቤት ውሳኔው በተሰጠ በሠላሣ ቀናት ውስጥ ውሳኔው የሀገር ደህንነትን፣ የሕዝብን የሞራል እሴት፣ የብሔረሰቦችን መሠረታዊ መብቶች አደጋ ላይ የሚጥል ነው ብሎ በሁለት ሦስተኛ ድምፅ በከፊል ወይም በሙሉ ውድቅ ካላደረገው ብቻ ነው። የሠላሳ ቀናቱ ጊዜ የሚቆጠረው ውሳኔው ይፋ ከተደረገበት ቀን ጀምሮ ይሆናል።',
+              'አንቀጽ 84 የሕገ መንግሥት ፍርድ ቤት ሥልጣንና ተግባር',
+              '1/ የሕገ መንግሥት ፍርድ ቤት በሕገ መንግሥታዊ ጉዳዮች ላይ የሚነሱ ጉዳዮችን እና ክርክሮችን የማየት እና የመዳኘት ሥልጣን ይኖረዋል።',
+              '2/ ከመዋቅራዊ ሕግ ውጭ ያሉ በፌዴራሉ መንግሥትም ሆነ በክልል ሕግ አውጪ አካላት የሚወጡ ሕጎች ከዚህ ሕገ መንግሥት ጋር ይቃረናሉ የሚል ጥያቄ ሲነሳና ጉዳዩም በሚመለከተው ፍርድ ቤት ወይም በባለ ጉዳዩ ሲቀርብለት መርምሮ ውሳኔ ይሰጣል።',
+              '3/ ሁሉንም የሕገ መንግሥት ዳኞች የሚያካትት የሕገ መንግሥት ዳኞች ጉባኤ የሕገ መንግሥት ጉዳዮች ትርጉም የሚመራበትን ሥነ ሥርዓት በመመሪያ ይወስናል።'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'sec-ch10-16',
+        badge: 'ገጽ 18 – 21 • አንቀጽ 12–16',
+        title: 'ምዕራፍ አሥር፣ ምዕራፍ አሥራ አንድ፣ የተጠቃለለ ቅጂ እና የመሸጋገሪያ ድንጋጌዎች',
+        subtitle: 'አንቀጽ 87–89፣ 93–105፣ አንቀጽ 14 (ቁጥር ሽግሽግ)፣ አንቀጽ 15 (መሸጋገሪያ) እና አንቀጽ 16',
+        blocks: [
+          {
+            id: 'art-87-89',
+            page: 'ገጽ 18',
+            heading: '12. በሕገ መንግሥቱ ምዕራፍ አሥር ሥር የተደረጉ ማሻሻያዎች (አንቀጽ 87፣ 88 እና 89)',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ አስር እንደሚከተለው ተሻሽሏል፦',
+              '1/ የሕገ መንግሥቱ አንቀጽ 87 ንዑስ አንቀጽ (1) ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል።',
+              '1/ የሀገሪቱ የመከላከያ ሠራዊት የብሔረሰቦችን ሚዛናዊ ተዋጽኦ ያካተተ ይሆናል።',
+              '2/ የሕገ መንግሥቱ አንቀጽ 88 ንዑስ አንቀጽ (2) ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል።',
+              '2/ መንግሥት የብሔረሰቦችን ማንነት የማክበርና በዚሁ ላይ በመመርኮዝ በመካከላቸው እኩልነት፣ አንድነትና ወንድማማችነትን የማጠናከር ግዴታ አለበት፡፡',
+              '3/ የሕገ መንግሥቱ አንቀጽ 89 ንዑስ አንቀጽ (4) እና (5) ተሰርዘው በሚከተሉት አዲስ ድንጋጌዎች እንደየቅደም ተከተላቸው ተተክተዋል፦',
+              '4/ በእድገት ወደኋላ ለቀሩ ብሔረሰቦች መንግሥት ልዩ ድጋፍ ያደርጋል።',
+              '5/ መንግሥት መሬትንና የተፈጥሮ ሀብት አያያዝ እና አጠቃቀም ለሕዝቡ የጋራ ጥቅምና እድገት የተመቸ እንዲሆን የማድረግ ኃላፊነት አለበት።'
+            ]
+          },
+          {
+            id: 'art-98',
+            page: 'ገጽ 18 – 20',
+            heading: '13. በሕገ መንግሥቱ ምዕራፍ አሥራ አንድ ሥር የተደረጉ ማሻሻያዎች — አንቀጽ 93፣ 95፣ 97፣ 98፣ 101–103 እና 105',
+            paragraphs: [
+              'የኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ ሕገ መንግሥት ምዕራፍ አሥራ አንድ እንደሚከተለው ተሻሽሏል፦',
+              '1/ የሕገ መንግሥቱ አንቀጽ 93 ንዑስ አንቀጽ (6) ተራ ፊደል (ሐ) ተሰርዞ በሚከተለው ድንጋጌ ተተክቷል፦',
+              'ሐ) ማናቸውም የአስቸኳይ ጊዜ አዋጅ እርምጃ ኢሰብዓዊ መሆኑን ሲያምንበት ፕሬዚዳንቱ ወይም የሚኒስትሮች ምክር ቤት እርምጃውን እንዲያስተካክል ሐሳብ መስጠት፣',
+              '2/ የሕገ መንግሥቱ አንቀጽ 95 ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦',
+              'አንቀጽ 95 የፋይናንስ ገቢን በሚመለከት',
+              '1/ የፌዴራሉ መንግሥትና ክልሎች የሚዋቀረውን የፌዴራል አደረጃጀት የተከተለ የገቢ ክፍፍል ያደርጋሉ፡፡',
+              '2/ በዚህ ሕገ መንግሥት አንቀጽ 96፣ 97፣ 98 እና 99 የተደነገጉ የታክስና የግብር ሥልጣን ክፍፍሎች ጤናማ የመንግሥት ፋይናንስን ለማረጋገጥና በየመንግሥታቱ መካከል ያለውን የፊስካል ግንኙነት ለማጠናከር አስፈላጊ መሆኑ ሲታመንበት፣ የፌዴሬሽኑ ምክር ቤትና የሕዝብ ተወካዮች ምክር ቤት በሚያካሂዱት የጋራ ስብሰባ፣ እያንዳንዱ ምክር ቤት በአባላቱ ሁለት ሦስተኛ ድምጽ ሲያጸድቀው ሊሻሻሉ ይችላሉ።',
+              '3/ በዚህ አንቀጽ ንዑስ አንቀጽ 2 መሰረት የሚወሰኑ ውሳኔዎች፤ ሕገ መንግስታዊ ኃላፊነትን ከገቢ ጋር የማጣጣም፤ የትብብር ፌዴራሊዝም መርህን፣ የታክስ አስተዳደር ቅልጥፍና፤ ተገማችነት እና አጠቃላይ የታክስ ሥርዓቱ የፖለቲካ፣ የኢኮኖሚ እና ማህበራዊ ግቦችን ለማሳካት ያለውን ሚና ታሳቢ ያደረጉ ሊሆኑ ይገባል፡፡',
+              '3/ በሕገ መንግሥቱ አንቀጽ 97 ንዑስ አንቀጽ (8) ላይ የተመለከተው “በአንቀጽ 98 ንዑስ አንቀጽ 3” የሚለው ሐረግ ተሰርዞ “በአንቀጽ 98 ንዑስ አንቀጽ 1” በሚል ተተክቷል።',
+              '4/ የሕገ መንግሥቱ አንቀጽ 98 ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፡፡',
+              'አንቀጽ 98 የጋራ የታክስና የግብር ሥልጣን',
+              '1/ የሚከተሉት የፌዴራል መንግሥትና የክልሎች የጋራ የታክስና የግብር ሥልጣን ናቸው፤ ሀ) የፌዴራል መንግሥትና ክልሎች በጋራ በሚያቋቁሟቸው የልማት ድርጅቶች ላይ የሚጣል የንግድ ትርፍ ግብር፣ የሥራ ግብር፣ የሽያጭና የኤክሳይስ ታክስ፤ ለ) በድርጅቶች የንግድ ትርፍና በባለ አክሲዮኖች የትርፍ ድርሻ ላይ የሚጣል ግብርና የሽያጭ ታክስ፤ ሐ) በከፍተኛ የማዕድን ሥራዎችና በማናቸውም የፔትሮሊየምና የጋዝ ሥራዎች ላይ የሚጣል የገቢ ግብርና የሮያሊቲ ክፍያ፡፡',
+              '2/ የጋራ የታክስ እና የግብር ስልጣን ውስጥ የሚካተቱ የግብር አይነቶች ላይ የፌደራል መንግሥት ታክስ ይጥላል፣ ይሰበስባል፡፡ የፌዴራል መንግሥት በዚህ አንቀጽ መሰረት የሚሰበስበው ገቢ የፌዴሬሽን ምክር ቤት በሚወስነው ቀመር ይከፋፈላል።',
+              '3/ የሕብረ ብሔራዊ አንድነት ኮሚሽን፣ የበይነ መንግስታት የፊስካል ጉዳዮች ላይ በጥናት የተመረኮዘ የምክረ ሃሳቦችን ለመንግሥት ያቀርባል።',
+              '5/ የሕገ መንግሥቱ አንቀጽ 101 ንዑስ አንቀጽ (1) ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦ 1/ ዋናው ኦዲተር በፕሬዚዳንቱ አቅራቢነት በሕዝብ ተወካዮች ምክር ቤት ይሾማል።',
+              '6/ የሕገ መንግሥቱ አንቀጽ 102 ንዑስ አንቀጽ (2) ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦ 2/ የቦርዱ አባላት በፕሬዚዳንቱ አቅራቢነት በሕዝብ ተወካዮች ምክር ቤት ይሾማሉ። ዝርዝሩ በሕግ ይወሰናል።',
+              '7/ የሕገ መንግሥቱ አንቀጽ 103 ንዑስ አንቀጽ (2) እና (5) ተሰርዘው በሚከተሉት አዲስ ድንጋጌዎች እንደየቅደም ተከተላቸው ተተክተዋል፦ 2/ የኮሚሽኑ አባላት በፕሬዚዳንቱ አቅራቢነት በሕዝብ ተወካዮች ምክር ቤት ይሾማሉ። 5/ የሕዝብ ቆጠራ የሚካሄድበት ሥርዓት እና ጊዜ ከአሥራ ሁለት አመት የማያንስ ሆኖ በሕግ ይወሰናል። በውጤቱም መሰረት የምርጫ ክልሎችን አከላለል የምርጫ ቦርድ በሚያቀርበው ረቂቅ መሠረት የፌዴሬሽኑ ምክር ቤት ይወስናል፡፡',
+              '8/ የሕገ መንግሥቱ አንቀጽ 105 ንዑስ አንቀጽ (1) ተራ ፊደል (ሀ) ተሰርዞ በሚከተለው አዲስ ድንጋጌ ተተክቷል፦ ሀ) ከፌዴሬሽኑ አባል ክልሎች ምክር ቤቶች ውስጥ ሶስት አራተኛ የክልል ምክር ቤቶች የቀረበውን ማሻሻያ በድምጽ ብልጫ ሲያጸድቁት፤'
+            ]
+          },
+          {
+            id: 'art-15',
+            page: 'ገጽ 20 – 21',
+            heading: 'አንቀጽ 14 (የምዕራፎችና የአንቀጾች ቁጥር እና የተጠቃለለ ቅጂ)፣ አንቀጽ 15 (የመሸጋገሪያ ድንጋጌዎች) እና አንቀጽ 16',
+            paragraphs: [
+              '14. የምዕራፎችና የአንቀጾች ቁጥር እና የተጠቃለለ ቅጂ',
+              '1/ ምዕራፍ ሰባት በዚህ ማሻሻያ አንቀጽ 9 መሠረት በመሰረዙ የሕገ መንግሥቱ ምዕራፍ ስምንት፣ ምዕራፍ ዘጠኝ፣ ምዕራፍ አሥር እና ምዕራፍ አሥራ አንድ እንደ ቅደም ተከተላቸው ምዕራፍ ሰባት፣ ምዕራፍ ስምንት፣ ምዕራፍ ዘጠኝ እና ምዕራፍ አሥር ሆነው ተሸጋሽገዋል።',
+              '2/ በዚህ ማሻሻያ በግልጽ ካልተመለከተ በስተቀር በዚህ ማሻሻያ ውስጥ የተጠቀሱት የሕገ መንግሥቱ አንቀጾች፣ ንዑስ አንቀጾችና ተራ ፊደሎች ቁጥር ይህ ማሻሻያ ከመጽናቱ በፊት የነበራቸው ቁጥር ነው፡፡ ሆኖም በዚህ ማሻሻያ በገቡ አዲስ ድንጋጌዎች ውስጥ የተደረጉ ማጣቀሻዎች በዚህ ማሻሻያ የገቡትን አዲስ ድንጋጌዎች ያመለክታሉ፡፡',
+              '3/ በዚህ ማሻሻያ አንቀጽ 6 ንዑስ አንቀጽ (1) እና አንቀጽ 10 ንዑስ አንቀጽ (3) መሠረት የሕገ መንግሥቱ አንቀጽ 47፣ 73 እና 74 በመሰረዛቸው የሕገ መንግሥቱ አንቀጾች በተጠቃለለው ቅጂ ውስጥ ከአንቀጽ 1 እስከ አንቀጽ 103 በተከታታይ ቁጥር ተሸጋሽገው ይቆጠራሉ፡፡',
+              '4/ በሕገ መንግሥቱም ሆነ በሌሎች ሕጎችና ሰነዶች ውስጥ ለሕገ መንግሥቱ አንቀጾች የተደረገ ማጣቀሻ በዚህ አንቀጽ ንዑስ አንቀጽ (1) እና (3) መሠረት በተሸጋሸገው አዲስ ቁጥር እንደተደረገ ይቆጠራል።',
+              '5/ በዚህ ማሻሻያ የተደረጉትን ለውጦች ያካተተ የሕገ መንግሥቱ የተጠቃለለ ቅጂ በፌዴራል ነጋሪት ጋዜጣ ታትሞ ይወጣል። የተጠቃለለው እና በነጋሪት ጋዜጣ የታተመው የሕገ መንግሥቱ ቅጂ ገዢ የሕገ መንግሥቱ ቅጂ ሆኖ ያገለግላል።',
+              '15. የመሸጋገሪያ ድንጋጌዎች',
+              '1/ ይህ ማሻሻያ በሚጸናበት ጊዜ በሥራ ላይ ያሉት የሕዝብ ተወካዮች ምክር ቤት እና የፌዴሬሽን ምክር ቤት የሥራ ዘመናቸው ማብቂያ እስከ 2025 ዓ.ም.፣ ሚያዝያ ወር የመጀመሪያው የሥራ ቀን ድረስ ይሆናል ።',
+              '2/ ይህ ማሻሻያ በነጋሪት ጋዜጣ በታተመበት ወቅት በሥልጣን ላይ ያሉት የሀገሪቱ ጠቅላይ ሚኒስትር ከሚያዝያ 1፣ 2019 ዓ.ም. ጀምሮ፣ በህዝብ ተወካዮች ምክር ቤት ፊት ቃለ መሃላ በማድረግ በዚህ ማሻሻያ በተደነገገው አዲስ አንቀጽ 69 (በተጠቃለለው ቅጂ አንቀጽ 68) አግባብ የኢፌዴሪ ፕሬዚዳንት በመሆን ያገለግላሉ፡፡',
+              '3/ ይህ ማሻሻያ በፀና በአንድ አመት ውስጥ የሕገ መንግሥት ፍርድ ቤት ተቋቁሞ ሥራ ይጀመራል። ፍርድ ቤቱ ተቋቁሞ ሥራ እስኪጀመር ድረስ በፌዴሬሽኑ ምክር ቤት እና በሕገ መንግሥት ጉዳዮች አጣሪ ጉባኤ ዘንድ የቀረቡ ወይም የሚቀርቡ የሕገ መንግሥት ትርጉም ጉዳዮች ነባሩን አሠራር በመከተል በፌዴሬሽኑ ምክር ቤት እና በሕገ መንግሥት ጉዳዮች አጣሪ ጉባኤ የሚታዩ እና ውሳኔ የሚያገኙ ይሆናል። በነባሩ አሰራር ታይተው ያልተቋጩ ጉዳዮች ወደ ሕገ መንግሥት ፍርድ ቤቱ እንዲተላለፉ ይደረጋል።',
+              '4/ በዚህ ማሻሻያ በመዋቅራዊ ሕግ እንደሚደነገጉ የተመለከቱ ጉዳዮች መዋቅራዊ ሕጉ እስኪወጣ ድረስ ከዚህ ማሻሻያ ጋር የማይቃረኑ በሥራ ላይ ያሉ ሕጎች፣ ደንቦች እና አሠራሮች ተፈጻሚነታቸው ይቀጥላል።',
+              '5/ ይህ ማሻሻያ በሚጸናበት ጊዜ በሥልጣን ላይ ያሉት የኢፌዴሪ ፕሬዚዳንት የሥልጣን ዘመን ማሻሻያው በሚያዝያ 1፣ 2019 ዓ.ም. ያበቃል፤ በሕግ የተደነገገው መብታቸውና ጥቅማቸው ይከበራል።',
+              '6/ ይህ ማሻሻያ በሚጸናበት ጊዜ በሥልጣን ላይ ያሉት ምክትል ጠቅላይ ሚኒስትር በዚህ ማሻሻያ መሠረት በዚህ ማሻሻያ በተደነገገው አዲስ አንቀጽ 75 (በተጠቃለለው ቅጂ አንቀጽ 72) አግባብ የኢፌዴሪ ምክትል ፕሬዚዳንት በመሆን ያገለግላሉ።',
+              '7/ የሕገ መንግሥት ፍርድ ቤቱ ተቋቁሞ ሥራ ሲጀምር የሕገ መንግሥት ጉዳዮች አጣሪ ጉባኤ ይፈርሳል።',
+              '16. ማሻሻያው የሚጸናበት ጊዜ',
+              'ይህ ማሻሻያ በፌዴራል ነጋሪት ጋዜጣ ታትሞ ከወጣበት ቀን ጀምሮ የጸና ይሆናል። — አዲስ አበባ፣ ቀን 2019 ዓ.ም.'
+            ]
+          }
+        ]
+      }
+    ];
+
+    // Appendix Concordance Table Data (Page 22)
+    const CONCORDANCE_ROWS = [
+      { oldRange: 'አንቀጽ 1–46', newRange: 'አንቀጽ 1–46', note: 'ቁጥራቸው አልተለወጠም', minOld: 1, maxOld: 46, offset: 0 },
+      { oldRange: 'አንቀጽ 47', newRange: '— (ተሰርዟል)', note: 'ተሰርዟል፤ ይዘቱ በአዲሱ አንቀጽ 46 ተካቷል', minOld: 47, maxOld: 47, offset: null },
+      { oldRange: 'አንቀጽ 48–49', newRange: 'አንቀጽ 47–48', note: 'በ1 ቁጥር ወደ ታች ተሸጋሽገዋል', minOld: 48, maxOld: 49, offset: -1 },
+      { oldRange: 'አንቀጽ 50–52', newRange: 'አንቀጽ 49–51', note: 'በ1 ቁጥር ወደ ታች ተሸጋሽገዋል', minOld: 50, maxOld: 52, offset: -1 },
+      { oldRange: 'አንቀጽ 53–68', newRange: 'አንቀጽ 52–67', note: 'በ1 ቁጥር ወደ ታች ተሸጋሽገዋል', minOld: 53, maxOld: 68, offset: -1 },
+      { oldRange: 'አንቀጽ 69–72', newRange: 'አንቀጽ 68–71', note: 'አንቀጽ 69–71 በዚህ ማሻሻያ አንቀጽ 10(1) የተጨመሩ አዲስ አንቀጾች ናቸው', minOld: 69, maxOld: 72, offset: -1 },
+      { oldRange: 'አንቀጽ 73–74', newRange: '— (ተሰርዘዋል)', note: 'ተሰርዘዋል', minOld: 73, maxOld: 74, offset: null },
+      { oldRange: 'አንቀጽ 75–77', newRange: 'አንቀጽ 72–74', note: 'በ3 ቁጥር ወደ ታች ተሸጋሽገዋል', minOld: 75, maxOld: 77, offset: -3 },
+      { oldRange: 'አንቀጽ 78–84', newRange: 'አንቀጽ 75–81', note: 'በ3 ቁጥር ወደ ታች ተሸጋሽገዋል', minOld: 78, maxOld: 84, offset: -3 },
+      { oldRange: 'አንቀጽ 85–92', newRange: 'አንቀጽ 82–89', note: 'በ3 ቁጥር ወደ ታች ተሸጋሽገዋል', minOld: 85, maxOld: 92, offset: -3 },
+      { oldRange: 'አንቀጽ 93–106', newRange: 'አንቀጽ 90–103', note: 'በ3 ቁጥር ወደ ታች ተሸጋሽገዋል', minOld: 93, maxOld: 106, offset: -3 }
+    ];
+
+    // Application State
+    let state = {
+      viewMode: 'full', // 'full' | 'chapter'
+      activeSectionId: 'sec-cover',
+      searchQuery: '',
+      fontSizeRem: 1.05,
+      bookmarks: JSON.parse(localStorage.getItem('eth_const_2019_bookmarks') || '[]')
+    };
+
+    // DOM Elements
+    const documentContainer = document.getElementById('documentContainer');
+    const sidebarNav = document.getElementById('sidebarNav');
+    const searchInput = document.getElementById('searchInput');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    const searchStatus = document.getElementById('searchStatus');
+    const viewModeToggle = document.getElementById('viewModeToggle');
+    const viewModeLabel = document.getElementById('viewModeLabel');
+    const chapterFilterBar = document.getElementById('chapterFilterBar');
+    const activeChapterTitle = document.getElementById('activeChapterTitle');
+    const bookmarkCount = document.getElementById('bookmarkCount');
+
+    // Utility: Escape HTML & Highlight Search Matches
+    function formatText(text, query) {
+      const escaped = text
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+      if (!query.trim()) return escaped;
+      const safeQuery = query.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`(${safeQuery})`, 'gi');
+      return escaped.replace(regex, '<mark class="gold-mark">$1</mark>');
+    }
+
+    // Utility: Show Toast
+    function showToast(msg) {
+      const toast = document.getElementById('toastNotification');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+
+    // Copy Clause Text to Clipboard (iFrame safe)
+    function copyBlockText(blockId) {
+      const el = document.getElementById(blockId);
+      if (!el) return;
+      const textToCopy = el.innerText;
+      const tempArea = document.createElement('textarea');
+      tempArea.value = textToCopy;
+      tempArea.style.position = 'fixed';
+      tempArea.style.opacity = '0';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand('copy');
+        showToast('✓ የአንቀጹ ጽሑፍ ወደ ቅንጥብ ሰሌዳ (Clipboard) ተቀድቷል።');
+      } catch (e) {
+        showToast('መቅዳት አልተቻለም።');
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    // Toggle Bookmark
+    function toggleBookmark(blockId, title) {
+      const idx = state.bookmarks.findIndex(b => b.id === blockId);
+      if (idx > -1) {
+        state.bookmarks.splice(idx, 1);
+        showToast('ዕልባቱ ተወግዷል።');
+      } else {
+        state.bookmarks.push({ id: blockId, title });
+        showToast('★ በዕልባቶች ዝርዝር ውስጥ ተመዝግቧል።');
+      }
+      localStorage.setItem('eth_const_2019_bookmarks', JSON.stringify(state.bookmarks));
+      updateBookmarkBadge();
+      renderDocument();
+    }
+
+    function updateBookmarkBadge() {
+      if (state.bookmarks.length > 0) {
+        bookmarkCount.textContent = state.bookmarks.length;
+        bookmarkCount.classList.remove('hidden');
+      } else {
+        bookmarkCount.classList.add('hidden');
+      }
+    }
+
+    // Render Sidebar Navigation
+    function renderSidebar() {
+      const allNavItems = [
+        ...CONSTITUTION_SECTIONS.map(s => ({ id: s.id, badge: s.badge, title: s.title })),
+        { id: 'sec-appendix', badge: 'ገጽ 22 • አባሪ', title: 'የአንቀጾች ቁጥር ተዛምዶ ሠንጠረዥ' }
+      ];
+
+      sidebarNav.innerHTML = allNavItems.map(item => {
+        const isActive = state.activeSectionId === item.id;
+        return `
+          <button
+            onclick="selectSection('${item.id}')"
+            class="w-full text-right p-3 rounded-xl transition flex flex-col gap-1 ${
+              isActive
+                ? 'bg-gold-500/20 gold-border-strong text-gold-100'
+                : 'bg-obsidian-900/50 hover:bg-obsidian-800/80 border border-transparent text-gold-300/90'
+            }"
+          >
+            <span class="text-[10px] font-semibold text-gold-400">${item.badge}</span>
+            <span class="text-xs font-bold leading-snug">${item.title}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    // Render Complete Document + Appendix Table
+    function renderDocument() {
+      const q = state.searchQuery.trim();
+      let totalMatches = 0;
+
+      // Determine which sections to display
+      let sectionsToRender = CONSTITUTION_SECTIONS;
+      if (state.viewMode === 'chapter' && !q && state.activeSectionId !== 'sec-appendix') {
+        sectionsToRender = CONSTITUTION_SECTIONS.filter(s => s.id === state.activeSectionId);
+      } else if (state.viewMode === 'chapter' && !q && state.activeSectionId === 'sec-appendix') {
+        sectionsToRender = [];
+      }
+
+      let html = '';
+
+      sectionsToRender.forEach(sec => {
+        // Filter blocks if searching
+        const matchingBlocks = sec.blocks.filter(block => {
+          if (!q) return true;
+          const haystack = [block.heading, block.subheading || '', ...block.paragraphs].join(' ');
+          return haystack.toLowerCase().includes(q.toLowerCase());
+        });
+
+        if (q && matchingBlocks.length === 0) return;
+
+        html += `
+          <section id="${sec.id}" class="rounded-2xl bg-obsidian-850/90 p-5 sm:p-7 gold-border space-y-6 scroll-mt-24">
+            <div class="border-b border-gold-500/25 pb-4">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-gold-500/15 text-gold-300 gold-border">
+                  ${sec.badge}
+                </span>
+              </div>
+              <h2 class="text-lg sm:text-2xl font-bold gold-gradient-text leading-snug">
+                ${formatText(sec.title, q)}
+              </h2>
+              <p class="text-xs sm:text-sm text-gold-400/85 mt-1">
+                ${formatText(sec.subtitle, q)}
+              </p>
+            </div>
+
+            <div class="space-y-6">
+              ${matchingBlocks.map(block => {
+                const isBookmarked = state.bookmarks.some(b => b.id === block.id);
+                if (q) {
+                  const combined = [block.heading, block.subheading || '', ...block.paragraphs].join(' ');
+                  const safeQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                  const m = combined.match(new RegExp(safeQ, 'gi'));
+                  if (m) totalMatches += m.length;
+                }
+
+                return `
+                  <article id="${block.id}" class="rounded-xl bg-obsidian-900/90 p-4 sm:p-6 gold-border hover:border-gold-500/50 transition space-y-3.5 scroll-mt-24">
+                    <div class="flex flex-wrap items-start justify-between gap-3 border-b border-gold-500/15 pb-3">
+                      <div class="space-y-1">
+                        <span class="inline-block text-[11px] font-medium px-2 py-0.5 rounded bg-obsidian-800 text-gold-400 border border-gold-500/20">
+                          ${block.page}
+                        </span>
+                        <h3 class="text-base sm:text-lg font-bold text-gold-200 leading-snug">
+                          ${formatText(block.heading, q)}
+                        </h3>
+                        ${block.subheading ? `<p class="text-xs text-gold-400/80">${formatText(block.subheading, q)}</p>` : ''}
+                      </div>
+
+                      <div class="flex items-center gap-1.5 shrink-0 no-print">
+                        <button
+                          onclick="toggleBookmark('${block.id}', '${block.heading.replace(/'/g, "\\'")}')"
+                          title="ዕልባት አድርግ"
+                          class="px-2.5 py-1.5 rounded-lg text-xs gold-border transition ${
+                            isBookmarked ? 'bg-gold-500/25 text-gold-200 font-bold' : 'bg-obsidian-800 text-gold-400 hover:bg-obsidian-700'
+                          }"
+                        >
+                          ${isBookmarked ? '★ ተመዝግቧል' : '☆ ዕልባት'}
+                        </button>
+                        <button
+                          onclick="copyBlockText('${block.id}')"
+                          title="ጽሑፉን ቅዳ"
+                          class="px-2.5 py-1.5 rounded-lg bg-obsidian-800 gold-border text-xs text-gold-300 hover:bg-obsidian-700 transition"
+                        >
+                          ቅዳ
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="space-y-3 text-gold-300/95">
+                      ${block.paragraphs.map(p => {
+                        const isArticleBanner = /^አንቀጽ\s+\d+/.test(p.trim());
+                        if (isArticleBanner) {
+                          return `
+                            <div class="mt-4 mb-2 px-4 py-2 rounded-lg bg-gold-500/15 border-r-4 border-gold-400 font-bold text-gold-200 text-base sm:text-lg">
+                              ${formatText(p, q)}
+                            </div>
+                          `;
+                        }
+                        return `<p class="leading-relaxed">${formatText(p, q)}</p>`;
+                      }).join('')}
+                    </div>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </section>
+        `;
+      });
+
+      // Appendix Section (Page 22)
+      const showAppendix =
+        state.viewMode === 'full' ||
+        q ||
+        state.activeSectionId === 'sec-appendix';
+
+      if (showAppendix) {
+        const filteredRows = CONCORDANCE_ROWS.filter(r => {
+          if (!q) return true;
+          return `${r.oldRange} ${r.newRange} ${r.note}`.toLowerCase().includes(q.toLowerCase());
+        });
+
+        if (!q || filteredRows.length > 0) {
+          if (q) totalMatches += filteredRows.length;
+          html += `
+            <section id="sec-appendix" class="rounded-2xl bg-obsidian-850/90 p-5 sm:p-7 gold-border-strong space-y-5 scroll-mt-24">
+              <div class="border-b border-gold-500/25 pb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-gold-500/15 text-gold-300 gold-border">
+                  ገጽ 22 • አባሪ (Appendix)
+                </span>
+                <h2 class="text-lg sm:text-2xl font-bold gold-gradient-text mt-2">
+                  የሕገ መንግሥቱ አንቀጾች የቀድሞና አዲስ ቁጥር ተዛምዶ (በማሻሻያው አንቀጽ 14 ንዑስ አንቀጽ (3) መሠረት)
+                </h2>
+              </div>
+
+              <div class="overflow-x-auto rounded-xl gold-border">
+                <table class="w-full text-right border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr class="bg-obsidian-950 text-gold-200 border-b border-gold-500/30">
+                      <th class="p-3.5 font-bold">በቀድሞ ሕገ መንግሥት ሥር ያለው ቁጥር</th>
+                      <th class="p-3.5 font-bold">በተጠቃለለው ቅጂ ያለው ቁጥር</th>
+                      <th class="p-3.5 font-bold">ማስታወሻ</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-gold-500/15 bg-obsidian-900/80 text-gold-300">
+                    ${filteredRows.map(row => `
+                      <tr class="hover:bg-obsidian-800/70 transition">
+                        <td class="p-3.5 font-semibold text-gold-200">${formatText(row.oldRange, q)}</td>
+                        <td class="p-3.5 font-bold text-gold-300">${formatText(row.newRange, q)}</td>
+                        <td class="p-3.5 text-gold-400/90">${formatText(row.note, q)}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          `;
+        }
+      }
+
+      if (!html) {
+        html = `
+          <div class="rounded-2xl bg-obsidian-850 p-10 gold-border text-center space-y-3">
+            <p class="text-lg font-bold text-gold-200">“${q}” የሚል ውጤት አልተገኘም</p>
+            <p class="text-xs text-gold-400">እባክዎ ሌላ የአማርኛ ቃል ወይም የአንቀጽ ቁጥር ይሞክሩ።</p>
+          </div>
+        `;
+      }
+
+      documentContainer.innerHTML = html;
+
+      // Update search status indicator
+      if (q) {
+        clearSearchBtn.classList.remove('hidden');
+        searchStatus.classList.remove('hidden');
+        searchStatus.textContent = `ለ“${q}” ${totalMatches} ተዛማጅ ውጤቶች ተገኝተዋል።`;
+      } else {
+        clearSearchBtn.classList.add('hidden');
+        searchStatus.classList.add('hidden');
+      }
+
+      // Update chapter filter bar if in chapter mode
+      if (state.viewMode === 'chapter' && !q) {
+        chapterFilterBar.classList.remove('hidden');
+        chapterFilterBar.classList.add('flex');
+        const allIds = [...CONSTITUTION_SECTIONS.map(s => ({ id: s.id, title: s.title })), { id: 'sec-appendix', title: 'አባሪ፡ የአንቀጾች ቁጥር ተዛምዶ' }];
+        const current = allIds.find(i => i.id === state.activeSectionId);
+        activeChapterTitle.textContent = current ? current.title : '';
+      } else {
+        chapterFilterBar.classList.add('hidden');
+        chapterFilterBar.classList.remove('flex');
+      }
+    }
+
+    // Navigation & Jump Helpers
+    function selectSection(sectionId) {
+      state.activeSectionId = sectionId;
+      renderSidebar();
+      renderDocument();
+      closeMobileSidebar();
+      const target = document.getElementById(sectionId);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function jumpToTarget(targetId) {
+      if (!targetId) return;
+      // Ensure target section is visible if in chapter mode
+      if (state.viewMode === 'chapter') {
+        const parentSec = CONSTITUTION_SECTIONS.find(s => s.id === targetId || s.blocks.some(b => b.id === targetId));
+        if (parentSec) {
+          state.activeSectionId = parentSec.id;
+        } else if (targetId === 'sec-appendix') {
+          state.activeSectionId = 'sec-appendix';
+        }
+        renderSidebar();
+        renderDocument();
+      }
+      closeMobileSidebar();
+      setTimeout(() => {
+        const el = document.getElementById(targetId);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          el.classList.add('ring-2', 'ring-gold-400');
+          setTimeout(() => el.classList.remove('ring-2', 'ring-gold-400'), 1800);
+        }
+      }, 60);
+    }
+
+    // Event Listeners
+    searchInput.addEventListener('input', (e) => {
+      state.searchQuery = e.target.value;
+      renderDocument();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      state.searchQuery = '';
+      searchInput.value = '';
+      renderDocument();
+    });
+
+    document.getElementById('quickJumpSelect').addEventListener('change', (e) => {
+      jumpToTarget(e.target.value);
+    });
+
+    viewModeToggle.addEventListener('click', () => {
+      state.viewMode = state.viewMode === 'full' ? 'chapter' : 'full';
+      viewModeLabel.textContent = state.viewMode === 'full' ? 'ሙሉ ሰነድ' : 'በምዕራፍ እይታ';
+      renderDocument();
+      showToast(state.viewMode === 'full' ? 'ሙሉ 22 ገጽ ሰነድ እይታ ተከፍቷል።' : 'በምዕራፍ የተከፋፈለ እይታ ተከፍቷል።');
+    });
+
+    // Prev / Next Chapter Buttons
+    const allSectionOrder = [...CONSTITUTION_SECTIONS.map(s => s.id), 'sec-appendix'];
+    document.getElementById('prevSectionBtn').addEventListener('click', () => {
+      const idx = allSectionOrder.indexOf(state.activeSectionId);
+      if (idx > 0) selectSection(allSectionOrder[idx - 1]);
+    });
+    document.getElementById('nextSectionBtn').addEventListener('click', () => {
+      const idx = allSectionOrder.indexOf(state.activeSectionId);
+      if (idx < allSectionOrder.length - 1) selectSection(allSectionOrder[idx + 1]);
+    });
+
+    // Font Size Controls
+    document.getElementById('fontIncBtn').addEventListener('click', () => {
+      state.fontSizeRem = Math.min(1.45, +(state.fontSizeRem + 0.08).toFixed(2));
+      document.documentElement.style.setProperty('--doc-font-size', `${state.fontSizeRem}rem`);
+      showToast(`የፊደል መጠን ጨምሯል (${Math.round(state.fontSizeRem * 100)}%)`);
+    });
+
+    document.getElementById('fontDecBtn').addEventListener('click', () => {
+      state.fontSizeRem = Math.max(0.85, +(state.fontSizeRem - 0.08).toFixed(2));
+      document.documentElement.style.setProperty('--doc-font-size', `${state.fontSizeRem}rem`);
+      showToast(`የፊደል መጠን ቀንሷል (${Math.round(state.fontSizeRem * 100)}%)`);
+    });
+
+    // Toggle Key Highlights Grid
+    document.getElementById('toggleHighlightsBtn').addEventListener('click', () => {
+      document.getElementById('highlightsGrid').classList.toggle('hidden');
+    });
+
+    // Mobile Sidebar Controls
+    const sidebarDrawer = document.getElementById('sidebarDrawer');
+    const sidebarBackdrop = document.getElementById('sidebarBackdrop');
+
+    function openMobileSidebar() {
+      sidebarDrawer.classList.remove('-translate-x-full');
+      sidebarBackdrop.classList.remove('hidden');
+    }
+
+    function closeMobileSidebar() {
+      sidebarDrawer.classList.add('-translate-x-full');
+      sidebarBackdrop.classList.add('hidden');
+    }
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', openMobileSidebar);
+    document.getElementById('closeSidebarBtn').addEventListener('click', closeMobileSidebar);
+    sidebarBackdrop.addEventListener('click', closeMobileSidebar);
+
+    // Bookmarks Modal
+    const bookmarksModal = document.getElementById('bookmarksModal');
+    const bookmarksList = document.getElementById('bookmarksList');
+
+    document.getElementById('bookmarksBtn').addEventListener('click', () => {
+      if (state.bookmarks.length === 0) {
+        bookmarksList.innerHTML = `<p class="text-gold-400/80 text-center py-6">እስካሁን ምንም ዕልባት አልመዘገቡም። በማንኛውም አንቀጽ ላይ “☆ ዕልባት” የሚለውን በመጫን ማስቀመጥ ይችላሉ።</p>`;
+      } else {
+        bookmarksList.innerHTML = state.bookmarks.map(b => `
+          <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-obsidian-850 gold-border">
+            <button onclick="bookmarksModal.classList.add('hidden'); bookmarksModal.classList.remove('flex'); jumpToTarget('${b.id}')" class="text-right font-semibold text-gold-200 hover:text-gold-100 flex-1">
+              ${b.title}
+            </button>
+            <button onclick="toggleBookmark('${b.id}', ''); document.getElementById('bookmarksBtn').click();" class="text-xs px-2 py-1 rounded bg-obsidian-800 text-gold-400 hover:text-gold-200">
+              አጥፋ
+            </button>
+          </div>
+        `).join('');
+      }
+      bookmarksModal.classList.remove('hidden');
+      bookmarksModal.classList.add('flex');
+    });
+
+    document.getElementById('closeBookmarksBtn').addEventListener('click', () => {
+      bookmarksModal.classList.add('hidden');
+      bookmarksModal.classList.remove('flex');
+    });
+
+    // Interactive Article Concordance Lookup (Page 22)
+    document.getElementById('articleLookupInput').addEventListener('input', (e) => {
+      const val = parseInt(e.target.value, 10);
+      const resBox = document.getElementById('articleLookupResult');
+      if (isNaN(val) || val < 1 || val > 106) {
+        resBox.innerHTML = 'እባክዎ ከ 1 እስከ 106 ያለ ትክክለኛ የቀድሞ አንቀጽ ቁጥር ያስገቡ።';
+        return;
+      }
+      const match = CONCORDANCE_ROWS.find(r => val >= r.minOld && val <= r.maxOld);
+      if (!match) return;
+      if (match.offset === null) {
+        resBox.innerHTML = `<strong class="text-gold-200">የቀድሞ አንቀጽ ${val}፦</strong> በዚህ ማሻሻያ <span class="underline text-gold-100">ተሰርዟል</span>። (${match.note})`;
+      } else {
+        const newNum = val + match.offset;
+        resBox.innerHTML = `<strong class="text-gold-200">የቀድሞ አንቀጽ ${val}</strong> → በተጠቃለለው ቅጂ <strong class="text-gold-100 text-base">አንቀጽ ${newNum}</strong> ሆኗል። <span class="text-gold-400/90 block mt-1">ማስታወሻ፡ ${match.note}</span>`;
+      }
+    });
+
+    // Initialize App
+    updateBookmarkBadge();
+    renderSidebar();
+    renderDocument();
+  </script>
+</body>
+</html>
